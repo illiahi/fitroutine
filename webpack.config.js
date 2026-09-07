@@ -52,7 +52,7 @@ export default {
               name="viewport"
               content="width=device-width, initial-scale=1.0"
             />
-            <title>React Capacitor Test</title>
+            <title>Fitroutine</title>
           </head>
 
           <body>
