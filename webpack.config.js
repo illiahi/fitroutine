@@ -21,6 +21,7 @@ export default {
       "@": path.resolve(__dirname, "src"),
       "@components": path.resolve(__dirname, "src/components"),
       "@pages": path.resolve(__dirname, "src/pages"),
+      "@images": path.resolve(__dirname, "src/assets/images"),
     },
     extensions: [".tsx", ".ts", ".js"],
   },
@@ -31,6 +32,10 @@ export default {
         test: /\.tsx?$/,
         use: "ts-loader",
         exclude: /node_modules/,
+      },
+      {
+        test: /\.svg$/i,
+        type: "asset/resource",
       },
     ],
   },

@@ -16,7 +16,8 @@
     "paths": {
       "@/*": ["./src/*"],
       "@components/*": ["./src/components/*"],
-      "@pages/*": ["./src/pages/*"]
+      "@pages/*": ["./src/pages/*"],
+      "@images/*": ["./src/assets/images/*"]
     }
   },
   "include": ["src"]
