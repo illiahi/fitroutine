@@ -1,7 +1,9 @@
+import WorkoutCard from "@components/Home/WorkoutCard";
+
 const Home = () => {
   return (
     <div>
-      <p>hello world</p>
+      <WorkoutCard />
     </div>
   );
 };
