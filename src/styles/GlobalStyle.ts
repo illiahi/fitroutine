@@ -1,4 +1,5 @@
 import { createGlobalStyle } from "styled-components";
+import "@assets/fonts/fonts.css";
 
 export const GlobalStyle = createGlobalStyle`
   *,:after,:before {
@@ -58,6 +59,7 @@ export const GlobalStyle = createGlobalStyle`
   body {
     color: ${({ theme }) => theme.colors.text};
     background-color: ${({ theme }) => theme.colors.background};
+    font-family: 'gothicA1', sans-serif;
   }
   a {
     text-decoration: none;
