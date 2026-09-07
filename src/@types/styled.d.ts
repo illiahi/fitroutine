@@ -12,11 +12,5 @@ declare module "styled-components" {
 
       border: string;
     };
-
-    radius: {
-      12: string;
-      14: string;
-      20: string;
-    };
   }
 }

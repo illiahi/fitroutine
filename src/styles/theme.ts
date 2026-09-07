@@ -11,10 +11,4 @@ export const theme: DefaultTheme = {
 
     border: "#E2E8F0",
   },
-
-  radius: {
-    12: "12px",
-    14: "14px",
-    20: "20px",
-  },
 } as const;
