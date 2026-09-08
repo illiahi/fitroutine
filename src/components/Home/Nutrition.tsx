@@ -1,8 +1,8 @@
 import styled from "styled-components";
 import { Link } from "react-router-dom";
 
-import ArrowRightIc from "@assets/images/common/ic_common_arrow_right_gray.svg";
-import NutritionIc from "@assets/images/home/ic_home_nutrition.svg";
+import ArrowRightIc from "@images/common/ic_common_arrow_right_gray.svg";
+import NutritionIc from "@images/home/ic_home_nutrition.svg";
 
 const Nutrition = () => {
   const goal = 140;
@@ -42,7 +42,7 @@ const Nutrition = () => {
 
 const NutritionWrapper = styled.div`
   width: 100%;
-  background: ${({ theme }) => theme.colors.background};
+  background: #fff;
   border-radius: 20px;
   border: 1px solid ${({ theme }) => theme.colors.border};
 `;
