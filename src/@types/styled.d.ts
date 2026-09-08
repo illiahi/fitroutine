@@ -6,6 +6,7 @@ declare module "styled-components" {
       primary: string;
       primaryLight: string;
       background: string;
+      backgroundLight: string;
 
       text: string;
       textSecondary: string;
