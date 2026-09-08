@@ -21,6 +21,7 @@ export default {
       "@": path.resolve(__dirname, "src"),
       "@layouts": path.resolve(__dirname, "src/layouts"),
       "@assets": path.resolve(__dirname, "src/assets"),
+      "@contexts": path.resolve(__dirname, "src/contexts"),
       "@components": path.resolve(__dirname, "src/components"),
       "@pages": path.resolve(__dirname, "src/pages"),
       "@images": path.resolve(__dirname, "src/assets/images"),

@@ -1,15 +1,27 @@
+import styled from "styled-components";
 import { Outlet } from "react-router-dom";
+import HeaderProvider from "@contexts/HeaderContext";
+import Header from "@components/Common/Header";
 import DockBar from "@components/Common/Dockbar";
 
 const MainLayout = () => {
   return (
     <>
-      <main>
+      <Main>
+        <HeaderProvider>
+          <Header />
+        </HeaderProvider>
         <Outlet />
-      </main>
+      </Main>
       <DockBar />
     </>
   );
 };
+
+const Main = styled.main`
+  width: 100%;
+  min-height: 100vh;
+  padding: 12px 0 64px;
+`;
 
 export default MainLayout;

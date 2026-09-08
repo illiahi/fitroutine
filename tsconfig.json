@@ -17,6 +17,7 @@
       "@/*": ["./src/*"],
       "@layouts/*": ["./src/layouts/*"],
       "@assets/*": ["./src/assets/*"],
+      "@contexts/*": ["./src/contexts/*"],
       "@components/*": ["./src/components/*"],
       "@pages/*": ["./src/pages/*"],
       "@images/*": ["./src/assets/images/*"]
