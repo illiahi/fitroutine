@@ -37,7 +37,7 @@ export default {
         exclude: /node_modules/,
       },
       {
-        test: /\.svg$/i,
+        test: /\.(svg|png)$/i,
         type: "asset/resource",
       },
     ],
