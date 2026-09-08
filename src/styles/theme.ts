@@ -3,6 +3,7 @@ import { DefaultTheme } from "styled-components";
 export const theme: DefaultTheme = {
   colors: {
     primary: "#84CC16",
+    primaryLight: "#ECFCCB",
     background: "#F8FAFC",
 
     text: "#0F172A",
