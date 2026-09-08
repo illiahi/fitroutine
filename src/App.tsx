@@ -1,12 +1,10 @@
 import styled from "styled-components";
 import AppRoutes from "@/routes";
-import Dockbar from "@components/Common/Dockbar";
 
 export default function App() {
   return (
     <Wrapper>
       <AppRoutes />
-      <Dockbar />
     </Wrapper>
   );
 }

@@ -1,11 +1,15 @@
 import { Routes, Route } from "react-router-dom";
 
+import MainLayout from "@layouts/MainLayout";
 import Home from "@pages/Home/Home";
 
 export default function AppRoutes() {
   return (
     <Routes>
-      <Route path="/" element={<Home />} />
+      {/* DockBar가 있는 페이지 */}
+      <Route element={<MainLayout />}>
+        <Route path="/" element={<Home />} />
+      </Route>
     </Routes>
   );
 }
