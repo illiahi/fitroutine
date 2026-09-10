@@ -1,18 +1,11 @@
 import styled from "styled-components";
 import { differenceInCalendarDays, format } from "date-fns";
 import { Link } from "react-router-dom";
+import type { RoutineItemProps } from "@type/routine";
 
 import ArrowRightIc from "@images/common/ic_common_arrow_right_gray.svg";
 
-interface ItemProps {
-  id: number;
-  title: string;
-  exerciseCount: number;
-  totalSets: number;
-  lastWorkoutDate: string;
-}
-
-const Item = ({ item }: { item: ItemProps }) => {
+const Item = ({ item }: { item: RoutineItemProps }) => {
   const { id, title, exerciseCount, totalSets, lastWorkoutDate } = item;
   const getRelativeDate = () => {
     const targetDate = new Date(lastWorkoutDate);

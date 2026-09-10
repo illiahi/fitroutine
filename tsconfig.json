@@ -16,10 +16,12 @@
     "paths": {
       "@layouts/*": ["./src/layouts/*"],
       "@assets/*": ["./src/assets/*"],
+      "@type/*": ["./src/types/*"],
       "@contexts/*": ["./src/contexts/*"],
       "@components/*": ["./src/components/*"],
       "@pages/*": ["./src/pages/*"],
       "@images/*": ["./src/assets/images/*"],
+      "@data/*": ["./src/assets/data/*"],
       "@/*": ["./src/*"]
     }
   },

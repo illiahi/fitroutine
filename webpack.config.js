@@ -20,10 +20,12 @@ export default {
     alias: {
       "@layouts": path.resolve(__dirname, "src/layouts"),
       "@assets": path.resolve(__dirname, "src/assets"),
+      "@type": path.resolve(__dirname, "src/types"),
       "@contexts": path.resolve(__dirname, "src/contexts"),
       "@components": path.resolve(__dirname, "src/components"),
       "@pages": path.resolve(__dirname, "src/pages"),
       "@images": path.resolve(__dirname, "src/assets/images"),
+      "@data": path.resolve(__dirname, "src/assets/data"),
       "@": path.resolve(__dirname, "src"),
     },
     extensions: [".tsx", ".ts", ".js"],

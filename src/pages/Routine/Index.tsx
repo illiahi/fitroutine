@@ -1,43 +1,15 @@
 import styled from "styled-components";
 import Item from "@components/Routine/Item";
 import PrimaryBtn from "@/components/Common/PrimaryBtn";
+import type { RoutineItemProps } from "@type/routine";
+
+import routineData from "@data/routine.json";
 
 const Index = () => {
-  const tmpData = [
-    {
-      id: 1,
-      title: "가슴 + 삼두",
-      exerciseCount: 5,
-      totalSets: 18,
-      lastWorkoutDate: "2026-09-10",
-    },
-    {
-      id: 2,
-      title: "등 + 이두",
-      exerciseCount: 6,
-      totalSets: 20,
-      lastWorkoutDate: "2026-09-08",
-    },
-    {
-      id: 3,
-      title: "하체",
-      exerciseCount: 5,
-      totalSets: 22,
-      lastWorkoutDate: "2026-09-07",
-    },
-    {
-      id: 4,
-      title: "어깨 + 팔",
-      exerciseCount: 6,
-      totalSets: 16,
-      lastWorkoutDate: "2026-09-06",
-    },
-  ];
-
   return (
     <>
       <Box>
-        {tmpData.map((item) => {
+        {routineData.map((item: RoutineItemProps) => {
           return <Item item={item} key={item.id} />;
         })}
       </Box>
