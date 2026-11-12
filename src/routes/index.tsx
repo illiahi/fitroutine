@@ -1,8 +1,12 @@
 import { Routes, Route } from "react-router-dom";
 
 import MainLayout from "@layouts/MainLayout";
+import SubLayout from "@layouts/SubLayout";
+
 import Home from "@pages/Home/Home";
+
 import Routine from "@pages/Routine/Index";
+import RoutineCreate from "@pages/Routine/Create";
 
 export default function AppRoutes() {
   return (
@@ -11,6 +15,10 @@ export default function AppRoutes() {
       <Route element={<MainLayout />}>
         <Route path="/" element={<Home />} />
         <Route path="/routine" element={<Routine />} />
+      </Route>
+
+      <Route element={<SubLayout />}>
+        <Route path="/routine/create" element={<RoutineCreate />} />
       </Route>
     </Routes>
   );

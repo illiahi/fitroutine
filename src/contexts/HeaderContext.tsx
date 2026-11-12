@@ -4,6 +4,7 @@ import { format } from "date-fns";
 interface HeaderData {
   title: string;
   subTitle?: string;
+  label?: string;
 }
 
 interface HeaderContextType {
@@ -27,6 +28,7 @@ const HeaderProvider = ({ children }: { children: ReactNode }) => {
   const [header, setHeader] = useState<HeaderData>({
     title: "안녕하세요!",
     subTitle: format(new Date(), "MM월 dd일"),
+    label: "",
   });
 
   return (
