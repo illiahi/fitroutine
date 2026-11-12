@@ -10,8 +10,8 @@ const MainLayout = () => {
       <Main>
         <HeaderProvider>
           <Header />
+          <Outlet />
         </HeaderProvider>
-        <Outlet />
       </Main>
       <DockBar />
     </>
