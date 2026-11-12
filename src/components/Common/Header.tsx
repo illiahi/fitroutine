@@ -26,7 +26,7 @@ const Wrapper = styled.div`
   width: 100%;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 20px;
+  padding: 20px 0;
 `;
 
 const TitleWrapper = styled.div`
