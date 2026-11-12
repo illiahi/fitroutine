@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import styled from "styled-components";
 import Item from "@components/Routine/Item";
 import PrimaryBtn from "@/components/Common/PrimaryBtn";
@@ -6,6 +7,8 @@ import type { RoutineItemProps } from "@type/routine";
 import routineData from "@data/routine.json";
 
 const Index = () => {
+  const navigate = useNavigate();
+
   return (
     <>
       <Box>
@@ -14,7 +17,7 @@ const Index = () => {
         })}
       </Box>
       <BtnWrapper>
-        <PrimaryBtn title="+ 루틴 만들기" event={() => {}} />
+        <PrimaryBtn title="+ 루틴 만들기" event={() => navigate("/routine/create")} />
       </BtnWrapper>
     </>
   );
