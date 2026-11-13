@@ -21,7 +21,7 @@ const MainLayout = () => {
 const Main = styled.main`
   width: 100%;
   min-height: 100vh;
-  padding-bottom: 64px;
+  padding-bottom: 84px;
 `;
 
 export default MainLayout;
