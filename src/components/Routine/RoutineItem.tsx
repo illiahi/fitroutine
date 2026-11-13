@@ -4,12 +4,12 @@ import MoveIc from "@images/routine/ic_routine_move.svg";
 import RemoveIc from "@images/routine/ic_routine_remove.svg";
 import DetailIc from "@images/routine/ic_routine_detail.svg";
 
-const RoutineItem = () => {
+const RoutineItem = ({ id, name }: { id: number; name: string }) => {
   return (
     <Item>
       <IndexText>01</IndexText>
       <TextWrapper>
-        <Title>벤치프레스</Title>
+        <Title>{name}</Title>
         <SetText>3세트 · 60kg · 8~10회</SetText>
       </TextWrapper>
       <IconWrapper>

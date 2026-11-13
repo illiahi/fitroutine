@@ -27,6 +27,7 @@ export default {
       "@pages": path.resolve(__dirname, "src/pages"),
       "@images": path.resolve(__dirname, "src/assets/images"),
       "@data": path.resolve(__dirname, "src/assets/data"),
+      "@store": path.resolve(__dirname, "src/store"),
       "@": path.resolve(__dirname, "src"),
     },
     extensions: [".tsx", ".ts", ".js"],

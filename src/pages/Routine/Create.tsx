@@ -1,13 +1,18 @@
 import { useLayoutEffect } from "react";
 import styled from "styled-components";
 import { useHeader } from "@contexts/HeaderContext";
+import { useRoutineStore } from "@store/useRoutineStore";
 
 import RoutineItem from "@components/Routine/RoutineItem";
 
 import PlusIc from "@images/common/ic_common_plus.svg";
 
+import exercises from "@data/exercises.json";
+
 const Create = () => {
   const { setHeader } = useHeader();
+  const selectedIds = useRoutineStore((state) => state.exerciseIds);
+  const selectedExercises = exercises.filter(({ id }) => selectedIds.includes(id));
 
   useLayoutEffect(() => {
     setHeader({ title: "루틴 만들기", subTitle: "" });
@@ -22,11 +27,13 @@ const Create = () => {
       <ExerciseWrapper>
         <ExerciseTitleWrapper>
           <ExerciseTitle>운동 목록</ExerciseTitle>
-          <ExerciseCounting>5개 운동</ExerciseCounting>
+          <ExerciseCounting>{selectedIds.length}개 운동</ExerciseCounting>
         </ExerciseTitleWrapper>
       </ExerciseWrapper>
       <ExerciseList>
-        <RoutineItem />
+        {selectedExercises.map(({ id, name }, index) => {
+          return <RoutineItem key={index} id={id} name={name} />;
+        })}
       </ExerciseList>
       <AddExerciseBtn type="button">
         <AddExerciseBtnPrefix>
