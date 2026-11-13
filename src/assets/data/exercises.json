@@ -1,0 +1,2404 @@
+[
+  {
+    "id": 1,
+    "name": "벤치프레스",
+    "nameEn": "Bench Press",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "CHEST",
+      "TRICEPS",
+      "FRONT_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 2,
+    "name": "인클라인 벤치프레스",
+    "nameEn": "Incline Bench Press",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "UPPER_CHEST",
+      "TRICEPS",
+      "FRONT_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 3,
+    "name": "디클라인 벤치프레스",
+    "nameEn": "Decline Bench Press",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "LOWER_CHEST",
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 4,
+    "name": "덤벨 벤치프레스",
+    "nameEn": "Dumbbell Bench Press",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "CHEST",
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 5,
+    "name": "인클라인 덤벨 프레스",
+    "nameEn": "Incline Dumbbell Press",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "UPPER_CHEST",
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 6,
+    "name": "디클라인 덤벨 프레스",
+    "nameEn": "Decline Dumbbell Press",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "LOWER_CHEST",
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 7,
+    "name": "체스트 프레스",
+    "nameEn": "Chest Press",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CHEST",
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 8,
+    "name": "인클라인 체스트 프레스",
+    "nameEn": "Incline Chest Press",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "UPPER_CHEST",
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 9,
+    "name": "디클라인 체스트 프레스",
+    "nameEn": "Decline Chest Press",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "LOWER_CHEST",
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 10,
+    "name": "덤벨 플라이",
+    "nameEn": "Dumbbell Fly",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 11,
+    "name": "인클라인 덤벨 플라이",
+    "nameEn": "Incline Dumbbell Fly",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "UPPER_CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 12,
+    "name": "케이블 플라이",
+    "nameEn": "Cable Fly",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 13,
+    "name": "하이 케이블 플라이",
+    "nameEn": "High Cable Fly",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "LOWER_CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 14,
+    "name": "로우 케이블 플라이",
+    "nameEn": "Low Cable Fly",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "UPPER_CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 15,
+    "name": "펙덱 플라이",
+    "nameEn": "Pec Deck Fly",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 16,
+    "name": "푸쉬업",
+    "nameEn": "Push-up",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "CHEST",
+      "TRICEPS",
+      "FRONT_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 17,
+    "name": "와이드 푸쉬업",
+    "nameEn": "Wide Push-up",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 18,
+    "name": "디클라인 푸쉬업",
+    "nameEn": "Decline Push-up",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "UPPER_CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 19,
+    "name": "딥스",
+    "nameEn": "Chest Dip",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "LOWER_CHEST",
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 20,
+    "name": "스미스 머신 벤치프레스",
+    "nameEn": "Smith Machine Bench Press",
+    "category": "CHEST",
+    "categoryName": "가슴",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CHEST",
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 21,
+    "name": "데드리프트",
+    "nameEn": "Deadlift",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "BACK",
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 22,
+    "name": "컨벤셔널 데드리프트",
+    "nameEn": "Conventional Deadlift",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "BACK",
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 23,
+    "name": "스모 데드리프트",
+    "nameEn": "Sumo Deadlift",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "GLUTES",
+      "QUADRICEPS",
+      "BACK"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 24,
+    "name": "랙 풀",
+    "nameEn": "Rack Pull",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "BACK",
+      "TRAPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 25,
+    "name": "랫 풀 다운",
+    "nameEn": "Lat Pulldown",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "LATS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 26,
+    "name": "와이드 그립 랫 풀 다운",
+    "nameEn": "Wide-Grip Lat Pulldown",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "LATS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 27,
+    "name": "언더그립 랫 풀 다운",
+    "nameEn": "Underhand Lat Pulldown",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "LATS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 28,
+    "name": "뉴트럴 그립 랫 풀 다운",
+    "nameEn": "Neutral-Grip Lat Pulldown",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "LATS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 29,
+    "name": "풀업",
+    "nameEn": "Pull-up",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "LATS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 30,
+    "name": "친업",
+    "nameEn": "Chin-up",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "LATS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 31,
+    "name": "어시스트 풀업",
+    "nameEn": "Assisted Pull-up",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "LATS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 32,
+    "name": "시티드 케이블 로우",
+    "nameEn": "Seated Cable Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "BACK",
+      "LATS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 33,
+    "name": "클로즈 그립 케이블 로우",
+    "nameEn": "Close-Grip Cable Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "LATS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 34,
+    "name": "와이드 그립 케이블 로우",
+    "nameEn": "Wide-Grip Cable Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "UPPER_BACK",
+      "REAR_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 35,
+    "name": "바벨 로우",
+    "nameEn": "Barbell Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "BACK",
+      "LATS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 36,
+    "name": "펜들레이 로우",
+    "nameEn": "Pendlay Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "UPPER_BACK",
+      "LATS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 37,
+    "name": "덤벨 로우",
+    "nameEn": "Dumbbell Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "LATS",
+      "BACK"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 38,
+    "name": "원암 덤벨 로우",
+    "nameEn": "Single-Arm Dumbbell Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "LATS",
+      "BACK"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 39,
+    "name": "체스트 서포티드 로우",
+    "nameEn": "Chest-Supported Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "UPPER_BACK",
+      "LATS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 40,
+    "name": "티바 로우",
+    "nameEn": "T-Bar Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "BACK",
+      "LATS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 41,
+    "name": "머신 로우",
+    "nameEn": "Machine Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "BACK",
+      "LATS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 42,
+    "name": "인버티드 로우",
+    "nameEn": "Inverted Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "BACK",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 43,
+    "name": "스트레이트 암 풀다운",
+    "nameEn": "Straight-Arm Pulldown",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "LATS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 44,
+    "name": "케이블 풀오버",
+    "nameEn": "Cable Pullover",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "LATS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 45,
+    "name": "덤벨 풀오버",
+    "nameEn": "Dumbbell Pullover",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "LATS",
+      "CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 46,
+    "name": "백 익스텐션",
+    "nameEn": "Back Extension",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "ERECTOR_SPINAE",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 47,
+    "name": "페이스 풀",
+    "nameEn": "Face Pull",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "REAR_DELTS",
+      "TRAPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 48,
+    "name": "슈러그",
+    "nameEn": "Shrug",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "TRAPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 49,
+    "name": "바벨 슈러그",
+    "nameEn": "Barbell Shrug",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "TRAPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 50,
+    "name": "리버스 그립 바벨 로우",
+    "nameEn": "Reverse-Grip Barbell Row",
+    "category": "BACK",
+    "categoryName": "등",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "LATS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 51,
+    "name": "오버헤드 프레스",
+    "nameEn": "Overhead Press",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "FRONT_DELTS",
+      "SIDE_DELTS",
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 52,
+    "name": "시티드 바벨 숄더 프레스",
+    "nameEn": "Seated Barbell Shoulder Press",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "FRONT_DELTS",
+      "SIDE_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 53,
+    "name": "덤벨 숄더 프레스",
+    "nameEn": "Dumbbell Shoulder Press",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "FRONT_DELTS",
+      "SIDE_DELTS",
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 54,
+    "name": "아놀드 프레스",
+    "nameEn": "Arnold Press",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "FRONT_DELTS",
+      "SIDE_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 55,
+    "name": "머신 숄더 프레스",
+    "nameEn": "Machine Shoulder Press",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "FRONT_DELTS",
+      "SIDE_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 56,
+    "name": "스미스 머신 숄더 프레스",
+    "nameEn": "Smith Machine Shoulder Press",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "FRONT_DELTS",
+      "SIDE_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 57,
+    "name": "사이드 레터럴 레이즈",
+    "nameEn": "Lateral Raise",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "SIDE_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 58,
+    "name": "케이블 레터럴 레이즈",
+    "nameEn": "Cable Lateral Raise",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "SIDE_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 59,
+    "name": "머신 레터럴 레이즈",
+    "nameEn": "Machine Lateral Raise",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "SIDE_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 60,
+    "name": "프론트 레이즈",
+    "nameEn": "Front Raise",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "FRONT_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 61,
+    "name": "케이블 프론트 레이즈",
+    "nameEn": "Cable Front Raise",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "FRONT_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 62,
+    "name": "벤트오버 레터럴 레이즈",
+    "nameEn": "Bent-Over Lateral Raise",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "REAR_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 63,
+    "name": "리버스 펙덱 플라이",
+    "nameEn": "Reverse Pec Deck Fly",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "REAR_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 64,
+    "name": "케이블 리어 델트 플라이",
+    "nameEn": "Cable Rear Delt Fly",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "REAR_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 65,
+    "name": "업라이트 로우",
+    "nameEn": "Upright Row",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "SIDE_DELTS",
+      "TRAPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 66,
+    "name": "바벨 하이 풀",
+    "nameEn": "Barbell High Pull",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "TRAPS",
+      "SIDE_DELTS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 67,
+    "name": "페이스 풀",
+    "nameEn": "Face Pull",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "REAR_DELTS",
+      "TRAPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 68,
+    "name": "덤벨 슈러그",
+    "nameEn": "Dumbbell Shrug",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "TRAPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 69,
+    "name": "바벨 슈러그",
+    "nameEn": "Barbell Shrug",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "TRAPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 70,
+    "name": "랜드마인 프레스",
+    "nameEn": "Landmine Press",
+    "category": "SHOULDERS",
+    "categoryName": "어깨",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "FRONT_DELTS",
+      "CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 71,
+    "name": "바벨 컬",
+    "nameEn": "Barbell Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 72,
+    "name": "이지바 컬",
+    "nameEn": "EZ-Bar Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 73,
+    "name": "덤벨 컬",
+    "nameEn": "Dumbbell Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 74,
+    "name": "교차 해머 컬",
+    "nameEn": "Cross-Body Hammer Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "BRACHIALIS",
+      "BRACHIORADIALIS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 75,
+    "name": "해머 컬",
+    "nameEn": "Hammer Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "BRACHIALIS",
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 76,
+    "name": "인클라인 덤벨 컬",
+    "nameEn": "Incline Dumbbell Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 77,
+    "name": "프리처 컬",
+    "nameEn": "Preacher Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 78,
+    "name": "머신 프리처 컬",
+    "nameEn": "Machine Preacher Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 79,
+    "name": "케이블 컬",
+    "nameEn": "Cable Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 80,
+    "name": "로프 해머 컬",
+    "nameEn": "Rope Hammer Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "BRACHIALIS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 81,
+    "name": "컨센트레이션 컬",
+    "nameEn": "Concentration Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 82,
+    "name": "스파이더 컬",
+    "nameEn": "Spider Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 83,
+    "name": "리버스 컬",
+    "nameEn": "Reverse Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "BRACHIORADIALIS",
+      "FOREARMS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 84,
+    "name": "조트맨 컬",
+    "nameEn": "Zottman Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "BICEPS",
+      "FOREARMS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 85,
+    "name": "드래그 컬",
+    "nameEn": "Drag Curl",
+    "category": "BICEPS",
+    "categoryName": "이두",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "BICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 86,
+    "name": "트라이셉스 푸시다운",
+    "nameEn": "Triceps Pushdown",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 87,
+    "name": "로프 푸시다운",
+    "nameEn": "Rope Pushdown",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 88,
+    "name": "바 푸시다운",
+    "nameEn": "Straight-Bar Pushdown",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 89,
+    "name": "오버헤드 케이블 익스텐션",
+    "nameEn": "Overhead Cable Extension",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 90,
+    "name": "덤벨 오버헤드 익스텐션",
+    "nameEn": "Dumbbell Overhead Extension",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 91,
+    "name": "원암 케이블 익스텐션",
+    "nameEn": "Single-Arm Cable Extension",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 92,
+    "name": "스컬 크러셔",
+    "nameEn": "Skull Crusher",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 93,
+    "name": "덤벨 라잉 트라이셉스 익스텐션",
+    "nameEn": "Dumbbell Lying Triceps Extension",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 94,
+    "name": "클로즈 그립 벤치프레스",
+    "nameEn": "Close-Grip Bench Press",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "TRICEPS",
+      "CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 95,
+    "name": "딥스",
+    "nameEn": "Triceps Dip",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "TRICEPS",
+      "CHEST"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 96,
+    "name": "벤치 딥스",
+    "nameEn": "Bench Dip",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 97,
+    "name": "덤벨 킥백",
+    "nameEn": "Dumbbell Kickback",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 98,
+    "name": "케이블 킥백",
+    "nameEn": "Cable Kickback",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 99,
+    "name": "머신 딥스",
+    "nameEn": "Machine Dip",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 100,
+    "name": "JM 프레스",
+    "nameEn": "JM Press",
+    "category": "TRICEPS",
+    "categoryName": "삼두",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "TRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 101,
+    "name": "백 스쿼트",
+    "nameEn": "Back Squat",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 102,
+    "name": "프론트 스쿼트",
+    "nameEn": "Front Squat",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "CORE"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 103,
+    "name": "고블릿 스쿼트",
+    "nameEn": "Goblet Squat",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 104,
+    "name": "스미스 머신 스쿼트",
+    "nameEn": "Smith Machine Squat",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 105,
+    "name": "핵 스쿼트",
+    "nameEn": "Hack Squat",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 106,
+    "name": "브이 스쿼트",
+    "nameEn": "V-Squat",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 107,
+    "name": "박스 스쿼트",
+    "nameEn": "Box Squat",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 108,
+    "name": "불가리안 스플릿 스쿼트",
+    "nameEn": "Bulgarian Split Squat",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 109,
+    "name": "런지",
+    "nameEn": "Lunge",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 110,
+    "name": "워킹 런지",
+    "nameEn": "Walking Lunge",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 111,
+    "name": "리버스 런지",
+    "nameEn": "Reverse Lunge",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "GLUTES",
+      "QUADRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 112,
+    "name": "레그 프레스",
+    "nameEn": "Leg Press",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 113,
+    "name": "싱글 레그 프레스",
+    "nameEn": "Single-Leg Press",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 114,
+    "name": "레그 익스텐션",
+    "nameEn": "Leg Extension",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "QUADRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 115,
+    "name": "시티드 레그 컬",
+    "nameEn": "Seated Leg Curl",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "HAMSTRINGS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 116,
+    "name": "라잉 레그 컬",
+    "nameEn": "Lying Leg Curl",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "HAMSTRINGS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 117,
+    "name": "스탠딩 레그 컬",
+    "nameEn": "Standing Leg Curl",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "HAMSTRINGS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 118,
+    "name": "루마니안 데드리프트",
+    "nameEn": "Romanian Deadlift",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "HAMSTRINGS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 119,
+    "name": "덤벨 루마니안 데드리프트",
+    "nameEn": "Dumbbell Romanian Deadlift",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "HAMSTRINGS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 120,
+    "name": "스티프 레그 데드리프트",
+    "nameEn": "Stiff-Leg Deadlift",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "HAMSTRINGS",
+      "ERECTOR_SPINAE"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 121,
+    "name": "굿모닝",
+    "nameEn": "Good Morning",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "HAMSTRINGS",
+      "ERECTOR_SPINAE"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 122,
+    "name": "힙 쓰러스트",
+    "nameEn": "Hip Thrust",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 123,
+    "name": "머신 힙 쓰러스트",
+    "nameEn": "Machine Hip Thrust",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 124,
+    "name": "글루트 브리지",
+    "nameEn": "Glute Bridge",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 125,
+    "name": "힙 어브덕션",
+    "nameEn": "Hip Abduction",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "GLUTE_MEDIUS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 126,
+    "name": "힙 어덕션",
+    "nameEn": "Hip Adduction",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "ADDUCTORS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 127,
+    "name": "케이블 킥백",
+    "nameEn": "Cable Glute Kickback",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 128,
+    "name": "케이블 풀스루",
+    "nameEn": "Cable Pull-Through",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 129,
+    "name": "스탠딩 카프 레이즈",
+    "nameEn": "Standing Calf Raise",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CALVES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 130,
+    "name": "시티드 카프 레이즈",
+    "nameEn": "Seated Calf Raise",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "SOLEUS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 131,
+    "name": "레그 프레스 카프 레이즈",
+    "nameEn": "Leg Press Calf Raise",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CALVES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 132,
+    "name": "스텝업",
+    "nameEn": "Step-up",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 133,
+    "name": "코사크 스쿼트",
+    "nameEn": "Cossack Squat",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "ADDUCTORS",
+      "QUADRICEPS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 134,
+    "name": "싱글 레그 데드리프트",
+    "nameEn": "Single-Leg Deadlift",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "HAMSTRINGS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 135,
+    "name": "리버스 하이퍼익스텐션",
+    "nameEn": "Reverse Hyperextension",
+    "category": "LEGS",
+    "categoryName": "하체",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 136,
+    "name": "크런치",
+    "nameEn": "Crunch",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "ABS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 137,
+    "name": "바이시클 크런치",
+    "nameEn": "Bicycle Crunch",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "ABS",
+      "OBLIQUES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 138,
+    "name": "리버스 크런치",
+    "nameEn": "Reverse Crunch",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "ABS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 139,
+    "name": "케이블 크런치",
+    "nameEn": "Cable Crunch",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "ABS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 140,
+    "name": "머신 크런치",
+    "nameEn": "Machine Crunch",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "ABS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 141,
+    "name": "플랭크",
+    "nameEn": "Plank",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "CORE",
+      "ABS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 142,
+    "name": "사이드 플랭크",
+    "nameEn": "Side Plank",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "OBLIQUES",
+      "CORE"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 143,
+    "name": "행잉 레그 레이즈",
+    "nameEn": "Hanging Leg Raise",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "ABS",
+      "HIP_FLEXORS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 144,
+    "name": "행잉 니 레이즈",
+    "nameEn": "Hanging Knee Raise",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "ABS",
+      "HIP_FLEXORS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 145,
+    "name": "라잉 레그 레이즈",
+    "nameEn": "Lying Leg Raise",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "ABS",
+      "HIP_FLEXORS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 146,
+    "name": "V업",
+    "nameEn": "V-Up",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "ABS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 147,
+    "name": "러시안 트위스트",
+    "nameEn": "Russian Twist",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "OBLIQUES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 148,
+    "name": "우드찹",
+    "nameEn": "Cable Woodchop",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "CABLE",
+    "equipmentName": "케이블",
+    "targetMuscles": [
+      "OBLIQUES",
+      "CORE"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 149,
+    "name": "데드버그",
+    "nameEn": "Dead Bug",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "CORE"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 150,
+    "name": "버드독",
+    "nameEn": "Bird Dog",
+    "category": "ABS",
+    "categoryName": "복근",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "CORE",
+      "ERECTOR_SPINAE"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 151,
+    "name": "러닝머신 걷기",
+    "nameEn": "Treadmill Walking",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CARDIO",
+      "LEGS"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 152,
+    "name": "러닝머신 달리기",
+    "nameEn": "Treadmill Running",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CARDIO",
+      "LEGS"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 153,
+    "name": "실내 자전거",
+    "nameEn": "Stationary Bike",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CARDIO",
+      "QUADRICEPS"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 154,
+    "name": "스핀 바이크",
+    "nameEn": "Spin Bike",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CARDIO",
+      "QUADRICEPS"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 155,
+    "name": "일립티컬",
+    "nameEn": "Elliptical",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CARDIO",
+      "LEGS"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 156,
+    "name": "스텝밀",
+    "nameEn": "Stair Climber",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CARDIO",
+      "GLUTES",
+      "QUADRICEPS"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 157,
+    "name": "로잉머신",
+    "nameEn": "Rowing Machine",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CARDIO",
+      "BACK",
+      "LEGS"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 158,
+    "name": "에어바이크",
+    "nameEn": "Air Bike",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "MACHINE",
+    "equipmentName": "머신",
+    "targetMuscles": [
+      "CARDIO",
+      "FULL_BODY"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 159,
+    "name": "줄넘기",
+    "nameEn": "Jump Rope",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "CARDIO",
+      "CALVES"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 160,
+    "name": "야외 달리기",
+    "nameEn": "Outdoor Running",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "OUTDOOR",
+    "equipmentName": "야외",
+    "targetMuscles": [
+      "CARDIO",
+      "LEGS"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 161,
+    "name": "걷기",
+    "nameEn": "Walking",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "OUTDOOR",
+    "equipmentName": "야외",
+    "targetMuscles": [
+      "CARDIO",
+      "LEGS"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 162,
+    "name": "수영",
+    "nameEn": "Swimming",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "OTHER",
+    "equipmentName": "기타",
+    "targetMuscles": [
+      "CARDIO",
+      "FULL_BODY"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 163,
+    "name": "하이킹",
+    "nameEn": "Hiking",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "OUTDOOR",
+    "equipmentName": "야외",
+    "targetMuscles": [
+      "CARDIO",
+      "LEGS"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 164,
+    "name": "점핑잭",
+    "nameEn": "Jumping Jack",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "CARDIO",
+      "FULL_BODY"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 165,
+    "name": "버피",
+    "nameEn": "Burpee",
+    "category": "CARDIO",
+    "categoryName": "유산소",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "CARDIO",
+      "FULL_BODY"
+    ],
+    "type": "CARDIO"
+  },
+  {
+    "id": 166,
+    "name": "케틀벨 스윙",
+    "nameEn": "Kettlebell Swing",
+    "category": "FULL_BODY",
+    "categoryName": "전신",
+    "equipment": "KETTLEBELL",
+    "equipmentName": "케틀벨",
+    "targetMuscles": [
+      "GLUTES",
+      "HAMSTRINGS",
+      "CORE"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 167,
+    "name": "케틀벨 고블릿 스쿼트",
+    "nameEn": "Kettlebell Goblet Squat",
+    "category": "FULL_BODY",
+    "categoryName": "전신",
+    "equipment": "KETTLEBELL",
+    "equipmentName": "케틀벨",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 168,
+    "name": "케틀벨 클린 앤 프레스",
+    "nameEn": "Kettlebell Clean and Press",
+    "category": "FULL_BODY",
+    "categoryName": "전신",
+    "equipment": "KETTLEBELL",
+    "equipmentName": "케틀벨",
+    "targetMuscles": [
+      "SHOULDERS",
+      "LEGS",
+      "CORE"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 169,
+    "name": "쓰러스터",
+    "nameEn": "Thruster",
+    "category": "FULL_BODY",
+    "categoryName": "전신",
+    "equipment": "BARBELL",
+    "equipmentName": "바벨",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "SHOULDERS",
+      "CORE"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 170,
+    "name": "맨몸 스쿼트",
+    "nameEn": "Bodyweight Squat",
+    "category": "FULL_BODY",
+    "categoryName": "전신",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 171,
+    "name": "마운틴 클라이머",
+    "nameEn": "Mountain Climber",
+    "category": "FULL_BODY",
+    "categoryName": "전신",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "CORE",
+      "CARDIO"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 172,
+    "name": "베어 크롤",
+    "nameEn": "Bear Crawl",
+    "category": "FULL_BODY",
+    "categoryName": "전신",
+    "equipment": "BODYWEIGHT",
+    "equipmentName": "맨몸",
+    "targetMuscles": [
+      "CORE",
+      "SHOULDERS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 173,
+    "name": "파머스 캐리",
+    "nameEn": "Farmer's Carry",
+    "category": "FULL_BODY",
+    "categoryName": "전신",
+    "equipment": "DUMBBELL",
+    "equipmentName": "덤벨",
+    "targetMuscles": [
+      "TRAPS",
+      "CORE",
+      "FOREARMS"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 174,
+    "name": "샌드백 캐리",
+    "nameEn": "Sandbag Carry",
+    "category": "FULL_BODY",
+    "categoryName": "전신",
+    "equipment": "OTHER",
+    "equipmentName": "기타",
+    "targetMuscles": [
+      "FULL_BODY",
+      "CORE"
+    ],
+    "type": "STRENGTH"
+  },
+  {
+    "id": 175,
+    "name": "배틀 로프",
+    "nameEn": "Battle Rope",
+    "category": "FULL_BODY",
+    "categoryName": "전신",
+    "equipment": "OTHER",
+    "equipmentName": "기타",
+    "targetMuscles": [
+      "SHOULDERS",
+      "CARDIO",
+      "CORE"
+    ],
+    "type": "STRENGTH"
+  }
+]

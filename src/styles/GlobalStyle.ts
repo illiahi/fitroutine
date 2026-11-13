@@ -2,6 +2,10 @@ import { createGlobalStyle } from "styled-components";
 import "@assets/fonts/fonts.css";
 
 export const GlobalStyle = createGlobalStyle`
+  * {
+    padding: 0;
+    margin: 0;
+  }
   *,:after,:before {
     -webkit-box-sizing: inherit;
     -moz-box-sizing: inherit;
