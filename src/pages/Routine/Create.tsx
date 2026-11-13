@@ -1,6 +1,7 @@
 import { useLayoutEffect } from "react";
 import styled from "styled-components";
 import { useHeader } from "@contexts/HeaderContext";
+import { useBottomAction } from "@contexts/BottomActionContext";
 import { useRoutineStore } from "@store/useRoutineStore";
 
 import RoutineItem from "@components/Routine/RoutineItem";
@@ -11,11 +12,17 @@ import exercises from "@data/exercises.json";
 
 const Create = () => {
   const { setHeader } = useHeader();
+  const { setBottomAction } = useBottomAction();
   const selectedIds = useRoutineStore((state) => state.exerciseIds);
   const selectedExercises = exercises.filter(({ id }) => selectedIds.includes(id));
 
   useLayoutEffect(() => {
     setHeader({ title: "루틴 만들기", subTitle: "" });
+    setBottomAction({
+      text: "루틴 저장",
+      disabled: false,
+      onClick: () => {},
+    });
   }, []);
 
   return (
