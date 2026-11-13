@@ -87,6 +87,7 @@ export const GlobalStyle = createGlobalStyle`
     line-height: inherit;
     border: 0;
     background-color: transparent;
+    outline: none;
   }
   img {
     max-width: 100vw;

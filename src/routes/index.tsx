@@ -8,6 +8,7 @@ import Home from "@pages/Home/Home";
 
 import Routine from "@pages/Routine/Index";
 import RoutineCreate from "@pages/Routine/Create";
+import Add from "@pages/Exercise/Add";
 
 export default function AppRoutes() {
   return (
@@ -20,6 +21,7 @@ export default function AppRoutes() {
 
       <Route element={<BottomActionLayout />}>
         <Route path="/routine/create" element={<RoutineCreate />} />
+        <Route path="/exercise/add" element={<Add />} />
       </Route>
     </Routes>
   );
