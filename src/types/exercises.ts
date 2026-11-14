@@ -8,3 +8,8 @@ export interface ExercisesProps {
   targetMuscles: string[];
   type: string;
 }
+
+export interface ExerciseSetProps {
+  weight?: number;
+  reps?: number;
+}

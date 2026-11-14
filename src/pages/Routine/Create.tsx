@@ -1,4 +1,4 @@
-import { useLayoutEffect } from "react";
+import { useLayoutEffect, useEffect } from "react";
 import styled from "styled-components";
 import { useHeader } from "@contexts/HeaderContext";
 import { useBottomAction } from "@contexts/BottomActionContext";
@@ -13,22 +13,28 @@ import exercises from "@data/exercises.json";
 const Create = () => {
   const { setHeader } = useHeader();
   const { setBottomAction } = useBottomAction();
-  const selectedIds = useRoutineStore((state) => state.exerciseIds);
-  const selectedExercises = exercises.filter(({ id }) => selectedIds.includes(id));
+  const { exerciseIds, exerciseRoutines } = useRoutineStore((state) => state);
+  const selectedExercises = exercises.filter(({ id }) => exerciseIds.includes(id));
 
   useLayoutEffect(() => {
     setHeader({ title: "루틴 만들기", subTitle: "" });
+  }, []);
+
+  useEffect(() => {
     setBottomAction({
       text: "루틴 저장",
       disabled: false,
-      onClick: () => {},
+      onClick: () => {
+        console.log(exerciseIds);
+        console.log(exerciseRoutines);
+      },
     });
-  }, []);
+  }, [exerciseIds, exerciseRoutines]);
 
   return (
     <Wrapper>
       <RoutineNameField />
-      <SelectedExerciseList exercises={selectedExercises} count={selectedIds.length} />
+      <SelectedExerciseList exercises={selectedExercises} count={exerciseIds.length} />
       <AddExerciseLink />
     </Wrapper>
   );

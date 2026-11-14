@@ -16,6 +16,7 @@ const Add = () => {
 
   const selectedExerciseIds = useRoutineStore((state) => state.exerciseIds);
   const setExercise = useRoutineStore((state) => state.setExercise);
+  const setExerciseSets = useRoutineStore((state) => state.setExerciseSets);
 
   const [keyword, setKeyword] = useState("");
   const [category, setCategory] = useState("ALL");
@@ -42,6 +43,10 @@ const Add = () => {
       text: "선택한 운동 추가",
       disabled: false,
       onClick: () => {
+        selected.map((id) => {
+          setExerciseSets(id, [{}]);
+        });
+
         setExercise(selected);
         navigate("/routine/create");
       },
