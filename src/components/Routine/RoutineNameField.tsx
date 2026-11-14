@@ -1,10 +1,18 @@
 import styled from "styled-components";
+import { useRoutineStore } from "@store/useRoutineStore";
 
 const RoutineNameField = () => {
+  const { routineName, setRoutineName } = useRoutineStore((state) => state);
+
   return (
     <InputBox>
       <InputTitle>루틴 이름</InputTitle>
-      <Input type="text" name="name" />
+      <Input
+        type="text"
+        name="name"
+        defaultValue={routineName}
+        onChange={(e) => setRoutineName(e.target.value)}
+      />
     </InputBox>
   );
 };

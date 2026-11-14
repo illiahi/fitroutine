@@ -7,12 +7,16 @@ import LeftArrowIc from "@images/common/ic_common_arrow_left_black.svg";
 const BackHeader = () => {
   const navigate = useNavigate();
   const {
-    header: { title, subTitle, label },
+    header: { title, subTitle, label, backLink },
   } = useHeader();
+  const handleBack = () => {
+    if (backLink) navigate(backLink);
+    else navigate(-1);
+  };
 
   return (
     <Wrapper>
-      <InnerLeft type="button" onClick={() => navigate(-1)}>
+      <InnerLeft type="button" onClick={handleBack}>
         <BackImgWrapper>
           <BackImg src={LeftArrowIc} />
         </BackImgWrapper>

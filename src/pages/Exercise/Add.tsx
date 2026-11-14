@@ -38,7 +38,11 @@ const Add = () => {
   };
 
   useEffect(() => {
-    setHeader({ title: "운동 추가", label: `${selected.length}개 선택` });
+    setHeader({
+      title: "운동 추가",
+      label: `${selected.length}개 선택`,
+      backLink: "/routine/create",
+    });
     setBottomAction({
       text: "선택한 운동 추가",
       disabled: false,

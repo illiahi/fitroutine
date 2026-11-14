@@ -24,6 +24,7 @@
       "@images/*": ["./src/assets/images/*"],
       "@data/*": ["./src/assets/data/*"],
       "@store/*": ["./src/store/*"],
+      "@database/*": ["./src/database/*"],
       "@/*": ["./src/*"]
     }
   },
