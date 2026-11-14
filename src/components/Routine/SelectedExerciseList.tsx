@@ -22,8 +22,8 @@ const SelectedExerciseList = ({ exercises, count }: SelectedExerciseListProps) =
         </ExerciseTitleWrapper>
       </ExerciseWrapper>
       <ExerciseList>
-        {exercises.map(({ id, name }) => (
-          <RoutineItem key={id} id={id} name={name} />
+        {exercises.map(({ id, name }, index) => (
+          <RoutineItem key={id} id={id} name={name} index={index} />
         ))}
       </ExerciseList>
     </>
@@ -60,6 +60,10 @@ const ExerciseCounting = styled.p`
 const ExerciseList = styled.div`
   width: 100%;
   margin-top: 12px;
+
+  & > * + * {
+    margin-top: 12px;
+  }
 `;
 
 export default SelectedExerciseList;

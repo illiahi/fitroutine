@@ -7,11 +7,7 @@
     "categoryName": "가슴",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "CHEST",
-      "TRICEPS",
-      "FRONT_DELTS"
-    ],
+    "targetMuscles": ["가슴", "삼두", "전면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -22,11 +18,7 @@
     "categoryName": "가슴",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "UPPER_CHEST",
-      "TRICEPS",
-      "FRONT_DELTS"
-    ],
+    "targetMuscles": ["윗가슴", "삼두", "전면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -37,10 +29,7 @@
     "categoryName": "가슴",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "LOWER_CHEST",
-      "TRICEPS"
-    ],
+    "targetMuscles": ["아랫가슴", "삼두"],
     "type": "STRENGTH"
   },
   {
@@ -51,10 +40,7 @@
     "categoryName": "가슴",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "CHEST",
-      "TRICEPS"
-    ],
+    "targetMuscles": ["가슴", "삼두"],
     "type": "STRENGTH"
   },
   {
@@ -65,10 +51,7 @@
     "categoryName": "가슴",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "UPPER_CHEST",
-      "TRICEPS"
-    ],
+    "targetMuscles": ["윗가슴", "삼두"],
     "type": "STRENGTH"
   },
   {
@@ -79,10 +62,7 @@
     "categoryName": "가슴",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "LOWER_CHEST",
-      "TRICEPS"
-    ],
+    "targetMuscles": ["아랫가슴", "삼두"],
     "type": "STRENGTH"
   },
   {
@@ -93,10 +73,7 @@
     "categoryName": "가슴",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CHEST",
-      "TRICEPS"
-    ],
+    "targetMuscles": ["가슴", "삼두"],
     "type": "STRENGTH"
   },
   {
@@ -107,10 +84,7 @@
     "categoryName": "가슴",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "UPPER_CHEST",
-      "TRICEPS"
-    ],
+    "targetMuscles": ["윗가슴", "삼두"],
     "type": "STRENGTH"
   },
   {
@@ -121,10 +95,7 @@
     "categoryName": "가슴",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "LOWER_CHEST",
-      "TRICEPS"
-    ],
+    "targetMuscles": ["아랫가슴", "삼두"],
     "type": "STRENGTH"
   },
   {
@@ -135,9 +106,7 @@
     "categoryName": "가슴",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "CHEST"
-    ],
+    "targetMuscles": ["가슴"],
     "type": "STRENGTH"
   },
   {
@@ -148,9 +117,7 @@
     "categoryName": "가슴",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "UPPER_CHEST"
-    ],
+    "targetMuscles": ["윗가슴"],
     "type": "STRENGTH"
   },
   {
@@ -161,9 +128,7 @@
     "categoryName": "가슴",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "CHEST"
-    ],
+    "targetMuscles": ["가슴"],
     "type": "STRENGTH"
   },
   {
@@ -174,9 +139,7 @@
     "categoryName": "가슴",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "LOWER_CHEST"
-    ],
+    "targetMuscles": ["아랫가슴"],
     "type": "STRENGTH"
   },
   {
@@ -187,9 +150,7 @@
     "categoryName": "가슴",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "UPPER_CHEST"
-    ],
+    "targetMuscles": ["윗가슴"],
     "type": "STRENGTH"
   },
   {
@@ -200,9 +161,7 @@
     "categoryName": "가슴",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CHEST"
-    ],
+    "targetMuscles": ["가슴"],
     "type": "STRENGTH"
   },
   {
@@ -213,11 +172,7 @@
     "categoryName": "가슴",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "CHEST",
-      "TRICEPS",
-      "FRONT_DELTS"
-    ],
+    "targetMuscles": ["가슴", "삼두", "전면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -228,9 +183,7 @@
     "categoryName": "가슴",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "CHEST"
-    ],
+    "targetMuscles": ["가슴"],
     "type": "STRENGTH"
   },
   {
@@ -241,9 +194,7 @@
     "categoryName": "가슴",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "UPPER_CHEST"
-    ],
+    "targetMuscles": ["윗가슴"],
     "type": "STRENGTH"
   },
   {
@@ -254,10 +205,7 @@
     "categoryName": "가슴",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "LOWER_CHEST",
-      "TRICEPS"
-    ],
+    "targetMuscles": ["아랫가슴", "삼두"],
     "type": "STRENGTH"
   },
   {
@@ -268,10 +216,7 @@
     "categoryName": "가슴",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CHEST",
-      "TRICEPS"
-    ],
+    "targetMuscles": ["가슴", "삼두"],
     "type": "STRENGTH"
   },
   {
@@ -282,11 +227,7 @@
     "categoryName": "등",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "BACK",
-      "GLUTES",
-      "HAMSTRINGS"
-    ],
+    "targetMuscles": ["등", "둔근", "햄스트링"],
     "type": "STRENGTH"
   },
   {
@@ -297,11 +238,7 @@
     "categoryName": "등",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "BACK",
-      "GLUTES",
-      "HAMSTRINGS"
-    ],
+    "targetMuscles": ["등", "둔근", "햄스트링"],
     "type": "STRENGTH"
   },
   {
@@ -312,11 +249,7 @@
     "categoryName": "등",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "GLUTES",
-      "QUADRICEPS",
-      "BACK"
-    ],
+    "targetMuscles": ["둔근", "대퇴사두근", "등"],
     "type": "STRENGTH"
   },
   {
@@ -327,11 +260,7 @@
     "categoryName": "등",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "BACK",
-      "TRAPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["등", "승모근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -342,10 +271,7 @@
     "categoryName": "등",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "LATS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["광배근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -356,10 +282,7 @@
     "categoryName": "등",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "LATS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["광배근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -370,10 +293,7 @@
     "categoryName": "등",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "LATS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["광배근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -384,10 +304,7 @@
     "categoryName": "등",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "LATS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["광배근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -398,10 +315,7 @@
     "categoryName": "등",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "LATS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["광배근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -412,10 +326,7 @@
     "categoryName": "등",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "LATS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["광배근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -426,10 +337,7 @@
     "categoryName": "등",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "LATS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["광배근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -440,11 +348,7 @@
     "categoryName": "등",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "BACK",
-      "LATS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["등", "광배근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -455,10 +359,7 @@
     "categoryName": "등",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "LATS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["광배근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -469,10 +370,7 @@
     "categoryName": "등",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "UPPER_BACK",
-      "REAR_DELTS"
-    ],
+    "targetMuscles": ["상부 등", "후면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -483,11 +381,7 @@
     "categoryName": "등",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "BACK",
-      "LATS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["등", "광배근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -498,10 +392,7 @@
     "categoryName": "등",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "UPPER_BACK",
-      "LATS"
-    ],
+    "targetMuscles": ["상부 등", "광배근"],
     "type": "STRENGTH"
   },
   {
@@ -512,10 +403,7 @@
     "categoryName": "등",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "LATS",
-      "BACK"
-    ],
+    "targetMuscles": ["광배근", "등"],
     "type": "STRENGTH"
   },
   {
@@ -526,10 +414,7 @@
     "categoryName": "등",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "LATS",
-      "BACK"
-    ],
+    "targetMuscles": ["광배근", "등"],
     "type": "STRENGTH"
   },
   {
@@ -540,10 +425,7 @@
     "categoryName": "등",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "UPPER_BACK",
-      "LATS"
-    ],
+    "targetMuscles": ["상부 등", "광배근"],
     "type": "STRENGTH"
   },
   {
@@ -554,10 +436,7 @@
     "categoryName": "등",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "BACK",
-      "LATS"
-    ],
+    "targetMuscles": ["등", "광배근"],
     "type": "STRENGTH"
   },
   {
@@ -568,10 +447,7 @@
     "categoryName": "등",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "BACK",
-      "LATS"
-    ],
+    "targetMuscles": ["등", "광배근"],
     "type": "STRENGTH"
   },
   {
@@ -582,10 +458,7 @@
     "categoryName": "등",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "BACK",
-      "BICEPS"
-    ],
+    "targetMuscles": ["등", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -596,9 +469,7 @@
     "categoryName": "등",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "LATS"
-    ],
+    "targetMuscles": ["광배근"],
     "type": "STRENGTH"
   },
   {
@@ -609,9 +480,7 @@
     "categoryName": "등",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "LATS"
-    ],
+    "targetMuscles": ["광배근"],
     "type": "STRENGTH"
   },
   {
@@ -622,10 +491,7 @@
     "categoryName": "등",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "LATS",
-      "CHEST"
-    ],
+    "targetMuscles": ["광배근", "가슴"],
     "type": "STRENGTH"
   },
   {
@@ -636,10 +502,7 @@
     "categoryName": "등",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "ERECTOR_SPINAE",
-      "GLUTES"
-    ],
+    "targetMuscles": ["척추기립근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -650,10 +513,7 @@
     "categoryName": "등",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "REAR_DELTS",
-      "TRAPS"
-    ],
+    "targetMuscles": ["후면 어깨", "승모근"],
     "type": "STRENGTH"
   },
   {
@@ -664,9 +524,7 @@
     "categoryName": "등",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "TRAPS"
-    ],
+    "targetMuscles": ["승모근"],
     "type": "STRENGTH"
   },
   {
@@ -677,9 +535,7 @@
     "categoryName": "등",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "TRAPS"
-    ],
+    "targetMuscles": ["승모근"],
     "type": "STRENGTH"
   },
   {
@@ -690,10 +546,7 @@
     "categoryName": "등",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "LATS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["광배근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -704,11 +557,7 @@
     "categoryName": "어깨",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "FRONT_DELTS",
-      "SIDE_DELTS",
-      "TRICEPS"
-    ],
+    "targetMuscles": ["전면 어깨", "측면 어깨", "삼두"],
     "type": "STRENGTH"
   },
   {
@@ -719,10 +568,7 @@
     "categoryName": "어깨",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "FRONT_DELTS",
-      "SIDE_DELTS"
-    ],
+    "targetMuscles": ["전면 어깨", "측면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -733,11 +579,7 @@
     "categoryName": "어깨",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "FRONT_DELTS",
-      "SIDE_DELTS",
-      "TRICEPS"
-    ],
+    "targetMuscles": ["전면 어깨", "측면 어깨", "삼두"],
     "type": "STRENGTH"
   },
   {
@@ -748,10 +590,7 @@
     "categoryName": "어깨",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "FRONT_DELTS",
-      "SIDE_DELTS"
-    ],
+    "targetMuscles": ["전면 어깨", "측면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -762,10 +601,7 @@
     "categoryName": "어깨",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "FRONT_DELTS",
-      "SIDE_DELTS"
-    ],
+    "targetMuscles": ["전면 어깨", "측면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -776,10 +612,7 @@
     "categoryName": "어깨",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "FRONT_DELTS",
-      "SIDE_DELTS"
-    ],
+    "targetMuscles": ["전면 어깨", "측면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -790,9 +623,7 @@
     "categoryName": "어깨",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "SIDE_DELTS"
-    ],
+    "targetMuscles": ["측면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -803,9 +634,7 @@
     "categoryName": "어깨",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "SIDE_DELTS"
-    ],
+    "targetMuscles": ["측면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -816,9 +645,7 @@
     "categoryName": "어깨",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "SIDE_DELTS"
-    ],
+    "targetMuscles": ["측면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -829,9 +656,7 @@
     "categoryName": "어깨",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "FRONT_DELTS"
-    ],
+    "targetMuscles": ["전면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -842,9 +667,7 @@
     "categoryName": "어깨",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "FRONT_DELTS"
-    ],
+    "targetMuscles": ["전면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -855,9 +678,7 @@
     "categoryName": "어깨",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "REAR_DELTS"
-    ],
+    "targetMuscles": ["후면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -868,9 +689,7 @@
     "categoryName": "어깨",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "REAR_DELTS"
-    ],
+    "targetMuscles": ["후면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -881,9 +700,7 @@
     "categoryName": "어깨",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "REAR_DELTS"
-    ],
+    "targetMuscles": ["후면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -894,10 +711,7 @@
     "categoryName": "어깨",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "SIDE_DELTS",
-      "TRAPS"
-    ],
+    "targetMuscles": ["측면 어깨", "승모근"],
     "type": "STRENGTH"
   },
   {
@@ -908,10 +722,7 @@
     "categoryName": "어깨",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "TRAPS",
-      "SIDE_DELTS"
-    ],
+    "targetMuscles": ["승모근", "측면 어깨"],
     "type": "STRENGTH"
   },
   {
@@ -922,10 +733,7 @@
     "categoryName": "어깨",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "REAR_DELTS",
-      "TRAPS"
-    ],
+    "targetMuscles": ["후면 어깨", "승모근"],
     "type": "STRENGTH"
   },
   {
@@ -936,9 +744,7 @@
     "categoryName": "어깨",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "TRAPS"
-    ],
+    "targetMuscles": ["승모근"],
     "type": "STRENGTH"
   },
   {
@@ -949,9 +755,7 @@
     "categoryName": "어깨",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "TRAPS"
-    ],
+    "targetMuscles": ["승모근"],
     "type": "STRENGTH"
   },
   {
@@ -962,10 +766,7 @@
     "categoryName": "어깨",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "FRONT_DELTS",
-      "CHEST"
-    ],
+    "targetMuscles": ["전면 어깨", "가슴"],
     "type": "STRENGTH"
   },
   {
@@ -976,9 +777,7 @@
     "categoryName": "이두",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "BICEPS"
-    ],
+    "targetMuscles": ["이두"],
     "type": "STRENGTH"
   },
   {
@@ -989,9 +788,7 @@
     "categoryName": "이두",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "BICEPS"
-    ],
+    "targetMuscles": ["이두"],
     "type": "STRENGTH"
   },
   {
@@ -1002,9 +799,7 @@
     "categoryName": "이두",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "BICEPS"
-    ],
+    "targetMuscles": ["이두"],
     "type": "STRENGTH"
   },
   {
@@ -1015,10 +810,7 @@
     "categoryName": "이두",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "BRACHIALIS",
-      "BRACHIORADIALIS"
-    ],
+    "targetMuscles": ["상완근", "상완요골근"],
     "type": "STRENGTH"
   },
   {
@@ -1029,10 +821,7 @@
     "categoryName": "이두",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "BRACHIALIS",
-      "BICEPS"
-    ],
+    "targetMuscles": ["상완근", "이두"],
     "type": "STRENGTH"
   },
   {
@@ -1043,9 +832,7 @@
     "categoryName": "이두",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "BICEPS"
-    ],
+    "targetMuscles": ["이두"],
     "type": "STRENGTH"
   },
   {
@@ -1056,9 +843,7 @@
     "categoryName": "이두",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "BICEPS"
-    ],
+    "targetMuscles": ["이두"],
     "type": "STRENGTH"
   },
   {
@@ -1069,9 +854,7 @@
     "categoryName": "이두",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "BICEPS"
-    ],
+    "targetMuscles": ["이두"],
     "type": "STRENGTH"
   },
   {
@@ -1082,9 +865,7 @@
     "categoryName": "이두",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "BICEPS"
-    ],
+    "targetMuscles": ["이두"],
     "type": "STRENGTH"
   },
   {
@@ -1095,9 +876,7 @@
     "categoryName": "이두",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "BRACHIALIS"
-    ],
+    "targetMuscles": ["상완근"],
     "type": "STRENGTH"
   },
   {
@@ -1108,9 +887,7 @@
     "categoryName": "이두",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "BICEPS"
-    ],
+    "targetMuscles": ["이두"],
     "type": "STRENGTH"
   },
   {
@@ -1121,9 +898,7 @@
     "categoryName": "이두",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "BICEPS"
-    ],
+    "targetMuscles": ["이두"],
     "type": "STRENGTH"
   },
   {
@@ -1134,10 +909,7 @@
     "categoryName": "이두",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "BRACHIORADIALIS",
-      "FOREARMS"
-    ],
+    "targetMuscles": ["상완요골근", "전완근"],
     "type": "STRENGTH"
   },
   {
@@ -1148,10 +920,7 @@
     "categoryName": "이두",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "BICEPS",
-      "FOREARMS"
-    ],
+    "targetMuscles": ["이두", "전완근"],
     "type": "STRENGTH"
   },
   {
@@ -1162,9 +931,7 @@
     "categoryName": "이두",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "BICEPS"
-    ],
+    "targetMuscles": ["이두"],
     "type": "STRENGTH"
   },
   {
@@ -1175,9 +942,7 @@
     "categoryName": "삼두",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1188,9 +953,7 @@
     "categoryName": "삼두",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1201,9 +964,7 @@
     "categoryName": "삼두",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1214,9 +975,7 @@
     "categoryName": "삼두",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1227,9 +986,7 @@
     "categoryName": "삼두",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1240,9 +997,7 @@
     "categoryName": "삼두",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1253,9 +1008,7 @@
     "categoryName": "삼두",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1266,9 +1019,7 @@
     "categoryName": "삼두",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1279,10 +1030,7 @@
     "categoryName": "삼두",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "TRICEPS",
-      "CHEST"
-    ],
+    "targetMuscles": ["삼두", "가슴"],
     "type": "STRENGTH"
   },
   {
@@ -1293,10 +1041,7 @@
     "categoryName": "삼두",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "TRICEPS",
-      "CHEST"
-    ],
+    "targetMuscles": ["삼두", "가슴"],
     "type": "STRENGTH"
   },
   {
@@ -1307,9 +1052,7 @@
     "categoryName": "삼두",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1320,9 +1063,7 @@
     "categoryName": "삼두",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1333,9 +1074,7 @@
     "categoryName": "삼두",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1346,9 +1085,7 @@
     "categoryName": "삼두",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1359,9 +1096,7 @@
     "categoryName": "삼두",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "TRICEPS"
-    ],
+    "targetMuscles": ["삼두"],
     "type": "STRENGTH"
   },
   {
@@ -1372,10 +1107,7 @@
     "categoryName": "하체",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1386,10 +1118,7 @@
     "categoryName": "하체",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "CORE"
-    ],
+    "targetMuscles": ["대퇴사두근", "코어"],
     "type": "STRENGTH"
   },
   {
@@ -1400,10 +1129,7 @@
     "categoryName": "하체",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1414,10 +1140,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1428,10 +1151,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1442,10 +1162,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1456,10 +1173,7 @@
     "categoryName": "하체",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1470,10 +1184,7 @@
     "categoryName": "하체",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1484,10 +1195,7 @@
     "categoryName": "하체",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1498,10 +1206,7 @@
     "categoryName": "하체",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1512,10 +1217,7 @@
     "categoryName": "하체",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "GLUTES",
-      "QUADRICEPS"
-    ],
+    "targetMuscles": ["둔근", "대퇴사두근"],
     "type": "STRENGTH"
   },
   {
@@ -1526,10 +1228,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1540,10 +1239,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1554,9 +1250,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "QUADRICEPS"
-    ],
+    "targetMuscles": ["대퇴사두근"],
     "type": "STRENGTH"
   },
   {
@@ -1567,9 +1261,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "HAMSTRINGS"
-    ],
+    "targetMuscles": ["햄스트링"],
     "type": "STRENGTH"
   },
   {
@@ -1580,9 +1272,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "HAMSTRINGS"
-    ],
+    "targetMuscles": ["햄스트링"],
     "type": "STRENGTH"
   },
   {
@@ -1593,9 +1283,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "HAMSTRINGS"
-    ],
+    "targetMuscles": ["햄스트링"],
     "type": "STRENGTH"
   },
   {
@@ -1606,10 +1294,7 @@
     "categoryName": "하체",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "HAMSTRINGS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["햄스트링", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1620,10 +1305,7 @@
     "categoryName": "하체",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "HAMSTRINGS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["햄스트링", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1634,10 +1316,7 @@
     "categoryName": "하체",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "HAMSTRINGS",
-      "ERECTOR_SPINAE"
-    ],
+    "targetMuscles": ["햄스트링", "척추기립근"],
     "type": "STRENGTH"
   },
   {
@@ -1648,10 +1327,7 @@
     "categoryName": "하체",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "HAMSTRINGS",
-      "ERECTOR_SPINAE"
-    ],
+    "targetMuscles": ["햄스트링", "척추기립근"],
     "type": "STRENGTH"
   },
   {
@@ -1662,9 +1338,7 @@
     "categoryName": "하체",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "GLUTES"
-    ],
+    "targetMuscles": ["둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1675,9 +1349,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "GLUTES"
-    ],
+    "targetMuscles": ["둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1688,9 +1360,7 @@
     "categoryName": "하체",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "GLUTES"
-    ],
+    "targetMuscles": ["둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1701,9 +1371,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "GLUTE_MEDIUS"
-    ],
+    "targetMuscles": ["중둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1714,9 +1382,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "ADDUCTORS"
-    ],
+    "targetMuscles": ["내전근"],
     "type": "STRENGTH"
   },
   {
@@ -1727,9 +1393,7 @@
     "categoryName": "하체",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "GLUTES"
-    ],
+    "targetMuscles": ["둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1740,10 +1404,7 @@
     "categoryName": "하체",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "GLUTES",
-      "HAMSTRINGS"
-    ],
+    "targetMuscles": ["둔근", "햄스트링"],
     "type": "STRENGTH"
   },
   {
@@ -1754,9 +1415,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CALVES"
-    ],
+    "targetMuscles": ["종아리"],
     "type": "STRENGTH"
   },
   {
@@ -1767,9 +1426,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "SOLEUS"
-    ],
+    "targetMuscles": ["가자미근"],
     "type": "STRENGTH"
   },
   {
@@ -1780,9 +1437,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CALVES"
-    ],
+    "targetMuscles": ["종아리"],
     "type": "STRENGTH"
   },
   {
@@ -1793,10 +1448,7 @@
     "categoryName": "하체",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1807,10 +1459,7 @@
     "categoryName": "하체",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "ADDUCTORS",
-      "QUADRICEPS"
-    ],
+    "targetMuscles": ["내전근", "대퇴사두근"],
     "type": "STRENGTH"
   },
   {
@@ -1821,10 +1470,7 @@
     "categoryName": "하체",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "HAMSTRINGS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["햄스트링", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -1835,10 +1481,7 @@
     "categoryName": "하체",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "GLUTES",
-      "HAMSTRINGS"
-    ],
+    "targetMuscles": ["둔근", "햄스트링"],
     "type": "STRENGTH"
   },
   {
@@ -1849,9 +1492,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "ABS"
-    ],
+    "targetMuscles": ["복근"],
     "type": "STRENGTH"
   },
   {
@@ -1862,10 +1503,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "ABS",
-      "OBLIQUES"
-    ],
+    "targetMuscles": ["복근", "복사근"],
     "type": "STRENGTH"
   },
   {
@@ -1876,9 +1514,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "ABS"
-    ],
+    "targetMuscles": ["복근"],
     "type": "STRENGTH"
   },
   {
@@ -1889,9 +1525,7 @@
     "categoryName": "복근",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "ABS"
-    ],
+    "targetMuscles": ["복근"],
     "type": "STRENGTH"
   },
   {
@@ -1902,9 +1536,7 @@
     "categoryName": "복근",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "ABS"
-    ],
+    "targetMuscles": ["복근"],
     "type": "STRENGTH"
   },
   {
@@ -1915,10 +1547,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "CORE",
-      "ABS"
-    ],
+    "targetMuscles": ["코어", "복근"],
     "type": "STRENGTH"
   },
   {
@@ -1929,10 +1558,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "OBLIQUES",
-      "CORE"
-    ],
+    "targetMuscles": ["복사근", "코어"],
     "type": "STRENGTH"
   },
   {
@@ -1943,10 +1569,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "ABS",
-      "HIP_FLEXORS"
-    ],
+    "targetMuscles": ["복근", "고관절 굴곡근"],
     "type": "STRENGTH"
   },
   {
@@ -1957,10 +1580,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "ABS",
-      "HIP_FLEXORS"
-    ],
+    "targetMuscles": ["복근", "고관절 굴곡근"],
     "type": "STRENGTH"
   },
   {
@@ -1971,10 +1591,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "ABS",
-      "HIP_FLEXORS"
-    ],
+    "targetMuscles": ["복근", "고관절 굴곡근"],
     "type": "STRENGTH"
   },
   {
@@ -1985,9 +1602,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "ABS"
-    ],
+    "targetMuscles": ["복근"],
     "type": "STRENGTH"
   },
   {
@@ -1998,9 +1613,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "OBLIQUES"
-    ],
+    "targetMuscles": ["복사근"],
     "type": "STRENGTH"
   },
   {
@@ -2011,10 +1624,7 @@
     "categoryName": "복근",
     "equipment": "CABLE",
     "equipmentName": "케이블",
-    "targetMuscles": [
-      "OBLIQUES",
-      "CORE"
-    ],
+    "targetMuscles": ["복사근", "코어"],
     "type": "STRENGTH"
   },
   {
@@ -2025,9 +1635,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "CORE"
-    ],
+    "targetMuscles": ["코어"],
     "type": "STRENGTH"
   },
   {
@@ -2038,10 +1646,7 @@
     "categoryName": "복근",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "CORE",
-      "ERECTOR_SPINAE"
-    ],
+    "targetMuscles": ["코어", "척추기립근"],
     "type": "STRENGTH"
   },
   {
@@ -2052,10 +1657,7 @@
     "categoryName": "유산소",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CARDIO",
-      "LEGS"
-    ],
+    "targetMuscles": ["유산소", "하체"],
     "type": "CARDIO"
   },
   {
@@ -2066,10 +1668,7 @@
     "categoryName": "유산소",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CARDIO",
-      "LEGS"
-    ],
+    "targetMuscles": ["유산소", "하체"],
     "type": "CARDIO"
   },
   {
@@ -2080,10 +1679,7 @@
     "categoryName": "유산소",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CARDIO",
-      "QUADRICEPS"
-    ],
+    "targetMuscles": ["유산소", "대퇴사두근"],
     "type": "CARDIO"
   },
   {
@@ -2094,10 +1690,7 @@
     "categoryName": "유산소",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CARDIO",
-      "QUADRICEPS"
-    ],
+    "targetMuscles": ["유산소", "대퇴사두근"],
     "type": "CARDIO"
   },
   {
@@ -2108,10 +1701,7 @@
     "categoryName": "유산소",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CARDIO",
-      "LEGS"
-    ],
+    "targetMuscles": ["유산소", "하체"],
     "type": "CARDIO"
   },
   {
@@ -2122,11 +1712,7 @@
     "categoryName": "유산소",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CARDIO",
-      "GLUTES",
-      "QUADRICEPS"
-    ],
+    "targetMuscles": ["유산소", "둔근", "대퇴사두근"],
     "type": "CARDIO"
   },
   {
@@ -2137,11 +1723,7 @@
     "categoryName": "유산소",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CARDIO",
-      "BACK",
-      "LEGS"
-    ],
+    "targetMuscles": ["유산소", "등", "하체"],
     "type": "CARDIO"
   },
   {
@@ -2152,10 +1734,7 @@
     "categoryName": "유산소",
     "equipment": "MACHINE",
     "equipmentName": "머신",
-    "targetMuscles": [
-      "CARDIO",
-      "FULL_BODY"
-    ],
+    "targetMuscles": ["유산소", "전신"],
     "type": "CARDIO"
   },
   {
@@ -2166,10 +1745,7 @@
     "categoryName": "유산소",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "CARDIO",
-      "CALVES"
-    ],
+    "targetMuscles": ["유산소", "종아리"],
     "type": "CARDIO"
   },
   {
@@ -2180,10 +1756,7 @@
     "categoryName": "유산소",
     "equipment": "OUTDOOR",
     "equipmentName": "야외",
-    "targetMuscles": [
-      "CARDIO",
-      "LEGS"
-    ],
+    "targetMuscles": ["유산소", "하체"],
     "type": "CARDIO"
   },
   {
@@ -2194,10 +1767,7 @@
     "categoryName": "유산소",
     "equipment": "OUTDOOR",
     "equipmentName": "야외",
-    "targetMuscles": [
-      "CARDIO",
-      "LEGS"
-    ],
+    "targetMuscles": ["유산소", "하체"],
     "type": "CARDIO"
   },
   {
@@ -2208,10 +1778,7 @@
     "categoryName": "유산소",
     "equipment": "OTHER",
     "equipmentName": "기타",
-    "targetMuscles": [
-      "CARDIO",
-      "FULL_BODY"
-    ],
+    "targetMuscles": ["유산소", "전신"],
     "type": "CARDIO"
   },
   {
@@ -2222,10 +1789,7 @@
     "categoryName": "유산소",
     "equipment": "OUTDOOR",
     "equipmentName": "야외",
-    "targetMuscles": [
-      "CARDIO",
-      "LEGS"
-    ],
+    "targetMuscles": ["유산소", "하체"],
     "type": "CARDIO"
   },
   {
@@ -2236,10 +1800,7 @@
     "categoryName": "유산소",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "CARDIO",
-      "FULL_BODY"
-    ],
+    "targetMuscles": ["유산소", "전신"],
     "type": "CARDIO"
   },
   {
@@ -2250,10 +1811,7 @@
     "categoryName": "유산소",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "CARDIO",
-      "FULL_BODY"
-    ],
+    "targetMuscles": ["유산소", "전신"],
     "type": "CARDIO"
   },
   {
@@ -2264,11 +1822,7 @@
     "categoryName": "전신",
     "equipment": "KETTLEBELL",
     "equipmentName": "케틀벨",
-    "targetMuscles": [
-      "GLUTES",
-      "HAMSTRINGS",
-      "CORE"
-    ],
+    "targetMuscles": ["둔근", "햄스트링", "코어"],
     "type": "STRENGTH"
   },
   {
@@ -2279,10 +1833,7 @@
     "categoryName": "전신",
     "equipment": "KETTLEBELL",
     "equipmentName": "케틀벨",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -2293,11 +1844,7 @@
     "categoryName": "전신",
     "equipment": "KETTLEBELL",
     "equipmentName": "케틀벨",
-    "targetMuscles": [
-      "SHOULDERS",
-      "LEGS",
-      "CORE"
-    ],
+    "targetMuscles": ["어깨", "하체", "코어"],
     "type": "STRENGTH"
   },
   {
@@ -2308,11 +1855,7 @@
     "categoryName": "전신",
     "equipment": "BARBELL",
     "equipmentName": "바벨",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "SHOULDERS",
-      "CORE"
-    ],
+    "targetMuscles": ["대퇴사두근", "어깨", "코어"],
     "type": "STRENGTH"
   },
   {
@@ -2323,10 +1866,7 @@
     "categoryName": "전신",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "QUADRICEPS",
-      "GLUTES"
-    ],
+    "targetMuscles": ["대퇴사두근", "둔근"],
     "type": "STRENGTH"
   },
   {
@@ -2337,10 +1877,7 @@
     "categoryName": "전신",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "CORE",
-      "CARDIO"
-    ],
+    "targetMuscles": ["코어", "유산소"],
     "type": "STRENGTH"
   },
   {
@@ -2351,10 +1888,7 @@
     "categoryName": "전신",
     "equipment": "BODYWEIGHT",
     "equipmentName": "맨몸",
-    "targetMuscles": [
-      "CORE",
-      "SHOULDERS"
-    ],
+    "targetMuscles": ["코어", "어깨"],
     "type": "STRENGTH"
   },
   {
@@ -2365,11 +1899,7 @@
     "categoryName": "전신",
     "equipment": "DUMBBELL",
     "equipmentName": "덤벨",
-    "targetMuscles": [
-      "TRAPS",
-      "CORE",
-      "FOREARMS"
-    ],
+    "targetMuscles": ["승모근", "코어", "전완근"],
     "type": "STRENGTH"
   },
   {
@@ -2380,10 +1910,7 @@
     "categoryName": "전신",
     "equipment": "OTHER",
     "equipmentName": "기타",
-    "targetMuscles": [
-      "FULL_BODY",
-      "CORE"
-    ],
+    "targetMuscles": ["전신", "코어"],
     "type": "STRENGTH"
   },
   {
@@ -2394,11 +1921,7 @@
     "categoryName": "전신",
     "equipment": "OTHER",
     "equipmentName": "기타",
-    "targetMuscles": [
-      "SHOULDERS",
-      "CARDIO",
-      "CORE"
-    ],
+    "targetMuscles": ["어깨", "유산소", "코어"],
     "type": "STRENGTH"
   }
 ]

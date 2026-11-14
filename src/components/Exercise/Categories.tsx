@@ -2,12 +2,22 @@ import styled from "styled-components";
 
 import { EXERCISE_CATEGORIES } from "@constants/categories";
 
-const Categories = () => {
+interface CategoryProps {
+  category: string;
+  onCategoryChange: (value: string) => void;
+}
+
+const Categories = ({ category, onCategoryChange }: CategoryProps) => {
   return (
     <List>
       {EXERCISE_CATEGORIES.map(({ code, name }) => {
         return (
-          <Item type="button" key={code}>
+          <Item
+            type="button"
+            key={code}
+            data-active={code === category}
+            onClick={() => onCategoryChange(code)}
+          >
             {name}
           </Item>
         );
@@ -21,7 +31,7 @@ const List = styled.div`
   flex-wrap: nowrap;
   overflow-x: auto;
   white-space: nowrap;
-  padding: 12px 0;
+  padding-bottom: 12px;
   margin-right: -20px;
   padding-right: 20px;
   gap: 8px;

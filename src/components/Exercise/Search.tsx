@@ -1,19 +1,21 @@
-import { useState } from "react";
 import styled from "styled-components";
 
 import SearchIc from "@images/common/ic_common_search.svg";
 
-const Search = () => {
-  const [search, setSearch] = useState("");
+interface searchProps {
+  keyword: string;
+  onChange: (e: React.ChangeEvent<HTMLInputElement>) => void;
+}
 
+const Search = ({ keyword, onChange }: searchProps) => {
   return (
     <SearchBox>
       <SearchInput
         type="text"
         name="search"
         placeholder="운동 이름 검색"
-        value={search}
-        onChange={(e) => setSearch(e.target.value)}
+        value={keyword}
+        onChange={onChange}
       />
     </SearchBox>
   );

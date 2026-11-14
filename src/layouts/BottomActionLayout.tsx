@@ -24,7 +24,7 @@ const BottomActionLayout = () => {
 const Main = styled.main`
   width: 100%;
   min-height: 100vh;
-  padding-bottom: 64px;
+  padding-bottom: 112px;
 `;
 
 export default BottomActionLayout;

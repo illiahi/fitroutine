@@ -4,10 +4,16 @@ import MoveIc from "@images/routine/ic_routine_move.svg";
 import RemoveIc from "@images/routine/ic_routine_remove.svg";
 import DetailIc from "@images/routine/ic_routine_detail.svg";
 
-const RoutineItem = ({ id, name }: { id: number; name: string }) => {
+interface RoutineItemProps {
+  id: number;
+  name: string;
+  index: number;
+}
+
+const RoutineItem = ({ id, name, index }: RoutineItemProps) => {
   return (
     <Item>
-      <IndexText>01</IndexText>
+      <IndexText>{String(index + 1).padStart(2, "0")}</IndexText>
       <TextWrapper>
         <Title>{name}</Title>
         <SetText>3세트 · 60kg · 8~10회</SetText>
