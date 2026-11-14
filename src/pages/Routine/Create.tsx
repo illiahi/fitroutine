@@ -13,8 +13,10 @@ import exercises from "@data/exercises.json";
 const Create = () => {
   const { setHeader } = useHeader();
   const { setBottomAction } = useBottomAction();
-  const { exerciseIds, exerciseRoutines } = useRoutineStore((state) => state);
-  const selectedExercises = exercises.filter(({ id }) => exerciseIds.includes(id));
+  const { exerciseRoutines } = useRoutineStore((state) => state);
+  const selectedExercises = exercises.filter(({ id }) =>
+    exerciseRoutines.map(({ exerciseId }) => exerciseId).includes(id)
+  );
 
   useLayoutEffect(() => {
     setHeader({ title: "루틴 만들기", subTitle: "" });
@@ -25,16 +27,15 @@ const Create = () => {
       text: "루틴 저장",
       disabled: false,
       onClick: () => {
-        console.log(exerciseIds);
         console.log(exerciseRoutines);
       },
     });
-  }, [exerciseIds, exerciseRoutines]);
+  }, [exerciseRoutines]);
 
   return (
     <Wrapper>
       <RoutineNameField />
-      <SelectedExerciseList exercises={selectedExercises} count={exerciseIds.length} />
+      <SelectedExerciseList exercises={selectedExercises} count={exerciseRoutines.length} />
       <AddExerciseLink />
     </Wrapper>
   );

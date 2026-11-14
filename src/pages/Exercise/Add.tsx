@@ -14,13 +14,13 @@ import exercises from "@data/exercises.json";
 const Add = () => {
   const navigate = useNavigate();
 
-  const selectedExerciseIds = useRoutineStore((state) => state.exerciseIds);
-  const setExercise = useRoutineStore((state) => state.setExercise);
-  const setExerciseSets = useRoutineStore((state) => state.setExerciseSets);
+  const { exerciseRoutines, setExerciseSets } = useRoutineStore((store) => store);
 
   const [keyword, setKeyword] = useState("");
   const [category, setCategory] = useState("ALL");
-  const [selected, setSelected] = useState<number[]>(selectedExerciseIds);
+  const [selected, setSelected] = useState<number[]>(
+    exerciseRoutines.map(({ exerciseId }) => exerciseId)
+  );
 
   const { setHeader } = useHeader();
   const { setBottomAction } = useBottomAction();
@@ -47,7 +47,6 @@ const Add = () => {
           setExerciseSets(id, [{}]);
         });
 
-        setExercise(selected);
         navigate("/routine/create");
       },
     });
