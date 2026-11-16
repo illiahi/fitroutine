@@ -33,6 +33,8 @@ const Create = () => {
 
     if (!routineName) {
       alert("루틴 이름을 작성해 주세요.");
+    } else if (exerciseRoutines.length <= 0) {
+      alert("운동을 추가해 주세요.");
     } else if (hasEmptySet) {
       alert("무게와 횟수를 모두 입력해 주세요.");
     } else {
