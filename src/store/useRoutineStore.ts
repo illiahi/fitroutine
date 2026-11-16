@@ -10,6 +10,7 @@ interface RoutineState {
   exerciseRoutines: ExerciseRoutine[];
   routineName: string;
   setExerciseSets: (exerciseId: number, sets: ExerciseSetProps[]) => void;
+  updateExercises: (exerciseItem: ExerciseRoutine[]) => void;
   clearExerciseSets: () => void;
   setRoutineName: (name: string) => void;
   clearRoutineName: () => void;
@@ -30,6 +31,7 @@ export const useRoutineStore = create<RoutineState>((set, get) => ({
           : [...state.exerciseRoutines, { exerciseId, sets }],
       };
     }),
+  updateExercises: (exerciseItem) => set({ exerciseRoutines: exerciseItem }),
   clearExerciseSets: () => set({ exerciseRoutines: [] }),
   setRoutineName: (name) => set({ routineName: name }),
   clearRoutineName: () => set({ routineName: "" }),

@@ -16,7 +16,7 @@ interface RoutineItemProps {
 
 const RoutineItem = ({ id, name, index }: RoutineItemProps) => {
   const [isOpen, setIsOpen] = useState(false);
-  const { exerciseRoutines, setExerciseSets } = useRoutineStore((state) => state);
+  const { exerciseRoutines, setExerciseSets, updateExercises } = useRoutineStore((state) => state);
   const sets = exerciseRoutines.find(({ exerciseId }) => exerciseId === id)?.sets ?? [];
   const summary = useMemo(() => {
     const weights = sets.map(({ weight }) => weight ?? 0);
@@ -39,6 +39,12 @@ const RoutineItem = ({ id, name, index }: RoutineItemProps) => {
     const newSets = [...sets, {}];
 
     setExerciseSets(id, newSets);
+  };
+
+  const handleRemoveExercise = () => {
+    const newData = exerciseRoutines.filter(({ exerciseId }) => exerciseId !== id);
+
+    updateExercises(newData);
   };
 
   const handleChangeEvent = (
@@ -64,7 +70,7 @@ const RoutineItem = ({ id, name, index }: RoutineItemProps) => {
           <IconBtn type="button">
             <IconMove src={MoveIc} />
           </IconBtn>
-          <IconBtn type="button">
+          <IconBtn type="button" onClick={handleRemoveExercise}>
             <IconRemove src={RemoveIc} />
           </IconBtn>
           <IconBtn type="button" onClick={() => setIsOpen((prev) => !prev)}>
