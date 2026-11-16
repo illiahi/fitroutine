@@ -6,9 +6,10 @@ import type { RoutineItemProps } from "@type/routine";
 import ArrowRightIc from "@images/common/ic_common_arrow_right_gray.svg";
 
 const Item = ({ item }: { item: RoutineItemProps }) => {
-  const { id, title, exerciseCount, totalSets, lastWorkoutDate } = item;
+  // const { id, title, exerciseCount, totalSets, lastWorkoutDate } = item;
+  const { id, name, totalExercises, totalSets, createdAt } = item;
   const getRelativeDate = () => {
-    const targetDate = new Date(lastWorkoutDate);
+    const targetDate = new Date(createdAt);
     const today = new Date();
     const diff = differenceInCalendarDays(today, targetDate);
 
@@ -23,10 +24,10 @@ const Item = ({ item }: { item: RoutineItemProps }) => {
     <ItemWrapper>
       <ItemContents to={`/routes/${id}`}>
         <InnerLeft>
-          <Title>{title}</Title>
+          <Title>{name}</Title>
           <SubTextGroup>
             <ExerciseCnt>
-              {exerciseCount}개 운동 · {totalSets}세트
+              {totalExercises}개 운동 · {totalSets}세트
             </ExerciseCnt>
             <WorkoutDate>마지막 운동: {getRelativeDate()}</WorkoutDate>
           </SubTextGroup>

@@ -30,6 +30,7 @@ export default {
       "@data": path.resolve(__dirname, "src/assets/data"),
       "@store": path.resolve(__dirname, "src/store"),
       "@database": path.resolve(__dirname, "src/database"),
+      "@utils": path.resolve(__dirname, "src/utils"),
       "@": path.resolve(__dirname, "src"),
     },
     extensions: [".tsx", ".ts", ".js"],

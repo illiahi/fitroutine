@@ -1,18 +1,31 @@
+import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import styled from "styled-components";
 import Item from "@components/Routine/Item";
 import PrimaryBtn from "@/components/Common/PrimaryBtn";
+
 import type { RoutineItemProps } from "@type/routine";
 
-import routineData from "@data/routine.json";
+import { getRoutineList } from "@utils/routineService";
 
 const Index = () => {
   const navigate = useNavigate();
+  const [routines, setRoutines] = useState<RoutineItemProps[]>([]);
+
+  useEffect(() => {
+    const fetchRoutines = async () => {
+      const data = await getRoutineList();
+
+      setRoutines(data);
+    };
+
+    fetchRoutines();
+  }, []);
 
   return (
     <>
       <Box>
-        {routineData.map((item: RoutineItemProps) => {
+        {routines.map((item: RoutineItemProps) => {
           return <Item item={item} key={item.id} />;
         })}
       </Box>

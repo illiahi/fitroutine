@@ -1,4 +1,5 @@
 import initDB from "@database/indexedDB";
+import type { ExerciseDBProps } from "@type/routine";
 
 export const addExercise = async (routineId: number, exerciseId: number, order: number) => {
   const db = await initDB();
@@ -24,7 +25,7 @@ export const addExercise = async (routineId: number, exerciseId: number, order: 
   });
 };
 
-export const getExercises = async (routineId: number) => {
+export const getExercises = async (routineId: number): Promise<ExerciseDBProps[]> => {
   const db = await initDB();
 
   return new Promise((resolve, reject) => {
