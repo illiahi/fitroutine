@@ -27,21 +27,31 @@ const Create = () => {
   );
 
   const handleSave = useCallback(async () => {
-    const id = await addRoutine(routineName);
+    const hasEmptySet = exerciseRoutines.some((exercise) =>
+      exercise.sets.some((set) => set.weight === undefined || set.reps === undefined)
+    );
 
-    for (const [index, item] of exerciseRoutines.entries()) {
-      const exerciseId = await addExercise(id, item.exerciseId, index + 1);
+    if (!routineName) {
+      alert("루틴 이름을 작성해 주세요.");
+    } else if (hasEmptySet) {
+      alert("무게와 횟수를 모두 입력해 주세요.");
+    } else {
+      const id = await addRoutine(routineName);
 
-      for (const [setIndex, set] of item.sets.entries()) {
-        await addExerciseSet(exerciseId, setIndex + 1, set.weight as number, set.reps as number);
+      for (const [index, item] of exerciseRoutines.entries()) {
+        const exerciseId = await addExercise(id, item.exerciseId, index + 1);
+
+        for (const [setIndex, set] of item.sets.entries()) {
+          await addExerciseSet(exerciseId, setIndex + 1, set.weight as number, set.reps as number);
+        }
       }
+
+      alert("루틴 저장이 완료되었습니다.");
+
+      clearRoutineName();
+      clearExerciseSets();
+      navigate("/routine");
     }
-
-    alert("루틴 저장이 완료되었습니다.");
-
-    clearRoutineName();
-    clearExerciseSets();
-    navigate("/routine");
   }, [routineName, exerciseRoutines]);
 
   useLayoutEffect(() => {
@@ -56,7 +66,7 @@ const Create = () => {
     });
 
     return () => setBottomAction(null);
-  }, []);
+  }, [handleSave]);
 
   return (
     <Wrapper>
