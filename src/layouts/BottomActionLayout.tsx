@@ -5,14 +5,18 @@ import BottomActionProvider from "@contexts/BottomActionContext";
 import BackHeader from "@components/Common/BackHeader";
 import BottomAction from "@components/Common/BottomAction";
 
-const BottomActionLayout = () => {
+interface BottomActionLayoutProps {
+  children?: React.ReactNode;
+}
+
+const BottomActionLayout = ({ children }: BottomActionLayoutProps) => {
   return (
     <>
       <Main>
         <BottomActionProvider>
           <HeaderProvider>
             <BackHeader />
-            <Outlet />
+            {children ?? <Outlet />}
           </HeaderProvider>
           <BottomAction />
         </BottomActionProvider>

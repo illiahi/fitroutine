@@ -5,12 +5,13 @@ import { useHeader } from "@contexts/HeaderContext";
 import { useBottomAction } from "@contexts/BottomActionContext";
 
 const RoutineDetail = () => {
+  const navigate = useNavigate();
   const { id } = useParams();
   const { setHeader } = useHeader();
   const { setBottomAction } = useBottomAction();
 
   useEffect(() => {
-    setHeader({ title: "가슴 + 삼두", subTitle: "", backLink: "/routine" });
+    setHeader({ title: "가슴 + 삼두", subTitle: "" });
     setBottomAction({
       text: "루틴 수정",
       disabled: false,

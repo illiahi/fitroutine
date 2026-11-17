@@ -3,9 +3,13 @@ import styled from "styled-components";
 
 import PlusIc from "@images/common/ic_common_plus.svg";
 
-const AddExerciseLink = () => {
+interface AddExerciseLinkProps {
+  clickEvent: () => void;
+}
+
+const AddExerciseLink = ({ clickEvent }: AddExerciseLinkProps) => {
   return (
-    <AddExerciseBtn to="/exercise/add">
+    <AddExerciseBtn type="button" onClick={clickEvent}>
       <AddExerciseBtnPrefix>
         <AddExerciseBtnPrefixIcon src={PlusIc} />
       </AddExerciseBtnPrefix>
@@ -14,7 +18,7 @@ const AddExerciseLink = () => {
   );
 };
 
-const AddExerciseBtn = styled(Link)`
+const AddExerciseBtn = styled.button`
   display: flex;
   width: 100%;
   height: 48px;

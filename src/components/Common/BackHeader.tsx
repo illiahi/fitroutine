@@ -7,10 +7,10 @@ import LeftArrowIc from "@images/common/ic_common_arrow_left_black.svg";
 const BackHeader = () => {
   const navigate = useNavigate();
   const {
-    header: { title, subTitle, label, backLink },
+    header: { title, subTitle, label, onBack },
   } = useHeader();
   const handleBack = () => {
-    if (backLink) navigate(backLink);
+    if (onBack) onBack();
     else navigate(-1);
   };
 

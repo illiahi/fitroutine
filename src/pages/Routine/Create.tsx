@@ -1,4 +1,4 @@
-import { useLayoutEffect, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useLayoutEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import styled from "styled-components";
 import { useHeader } from "@contexts/HeaderContext";
@@ -9,13 +9,19 @@ import { addRoutine } from "@database/services/routineDB";
 import { addExercise } from "@database/services/exerciseDB";
 import { addExerciseSet } from "@database/services/exerciseSetDB";
 
+import BottomActionLayout from "@layouts/BottomActionLayout";
+
 import RoutineNameField from "@components/Routine/RoutineNameField";
 import SelectedExerciseList from "@components/Routine/SelectedExerciseList";
 import AddExerciseLink from "@components/Routine/AddExerciseLink";
+import FullModal from "@components/Modal/FullModal";
+import AddExercise from "@components/Exercise/AddExercise";
 
 import exercises from "@data/exercises.json";
 
 const Create = () => {
+  const [isOpen, setIsOpen] = useState(false);
+
   const navigate = useNavigate();
   const { setHeader } = useHeader();
   const { setBottomAction } = useBottomAction();
@@ -25,6 +31,14 @@ const Create = () => {
   const selectedExercises = exercises.filter(({ id }) =>
     exerciseRoutines.map(({ exerciseId }) => exerciseId).includes(id)
   );
+
+  const handleCloseModal = () => {
+    if (window.history.state?.modal) {
+      window.history.back();
+    }
+
+    setIsOpen(false);
+  };
 
   const handleSave = useCallback(async () => {
     const hasEmptySet = exerciseRoutines.some((exercise) =>
@@ -57,7 +71,7 @@ const Create = () => {
   }, [routineName, exerciseRoutines]);
 
   useLayoutEffect(() => {
-    setHeader({ title: "루틴 만들기", subTitle: "", backLink: "/routine" });
+    setHeader({ title: "루틴 만들기", subTitle: "" });
   }, []);
 
   useEffect(() => {
@@ -70,12 +84,36 @@ const Create = () => {
     return () => setBottomAction(null);
   }, [handleSave]);
 
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const handlePopState = (event: PopStateEvent) => {
+      if (!event.state?.modal) {
+        setIsOpen(false);
+      }
+    };
+
+    window.history.pushState({ modal: true }, "", window.location.href);
+    window.addEventListener("popstate", handlePopState);
+
+    return () => {
+      window.removeEventListener("popstate", handlePopState);
+    };
+  }, [isOpen]);
+
   return (
-    <Wrapper>
-      <RoutineNameField />
-      <SelectedExerciseList exercises={selectedExercises} count={exerciseRoutines.length} />
-      <AddExerciseLink />
-    </Wrapper>
+    <>
+      <Wrapper>
+        <RoutineNameField />
+        <SelectedExerciseList exercises={selectedExercises} count={exerciseRoutines.length} />
+        <AddExerciseLink clickEvent={() => setIsOpen(true)} />
+      </Wrapper>
+      <FullModal isOpen={isOpen}>
+        <BottomActionLayout>
+          <AddExercise onBack={handleCloseModal} />
+        </BottomActionLayout>
+      </FullModal>
+    </>
   );
 };
 

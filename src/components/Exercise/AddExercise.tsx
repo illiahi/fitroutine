@@ -1,6 +1,6 @@
-import { useState, useMemo, useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { useState, useMemo, useLayoutEffect } from "react";
 import styled from "styled-components";
+
 import { useHeader } from "@contexts/HeaderContext";
 import { useBottomAction } from "@contexts/BottomActionContext";
 import { useRoutineStore } from "@store/useRoutineStore";
@@ -11,9 +11,11 @@ import ExerciseList from "@components/Exercise/ExerciseList";
 
 import exercises from "@data/exercises.json";
 
-const Add = () => {
-  const navigate = useNavigate();
+interface AddExerciseProps {
+  onBack: () => void;
+}
 
+const AddExercise = ({ onBack }: AddExerciseProps) => {
   const { exerciseRoutines, setExerciseSets } = useRoutineStore((store) => store);
 
   const [keyword, setKeyword] = useState("");
@@ -37,11 +39,11 @@ const Add = () => {
     setSelected((prev) => (prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]));
   };
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     setHeader({
       title: "운동 추가",
       label: `${selected.length}개 선택`,
-      backLink: "/routine/create",
+      onBack,
     });
     setBottomAction({
       text: "선택한 운동 추가",
@@ -51,7 +53,7 @@ const Add = () => {
           setExerciseSets(id, [{}]);
         });
 
-        navigate("/routine/create");
+        onBack();
       },
     });
   }, [selected]);
@@ -74,4 +76,4 @@ const Wrapper = styled.div`
   font-size: 0;
 `;
 
-export default Add;
+export default AddExercise;

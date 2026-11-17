@@ -5,7 +5,7 @@ interface HeaderData {
   title: string;
   subTitle?: string;
   label?: string;
-  backLink?: string;
+  onBack?: () => void;
 }
 
 interface HeaderContextType {
@@ -30,7 +30,6 @@ const HeaderProvider = ({ children }: { children: ReactNode }) => {
     title: "안녕하세요!",
     subTitle: format(new Date(), "MM월 dd일"),
     label: "",
-    backLink: "",
   });
 
   return (
