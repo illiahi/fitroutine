@@ -22,7 +22,7 @@ const Item = ({ item }: { item: RoutineItemProps }) => {
 
   return (
     <ItemWrapper>
-      <ItemContents to={`/routes/${id}`}>
+      <ItemContents to={`/routine/${id}`}>
         <InnerLeft>
           <Title>{name}</Title>
           <SubTextGroup>
