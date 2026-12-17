@@ -2,3 +2,9 @@ node_modules
 dist
 android
 build
+.next
+out
+coverage
+generated
+next-env.d.ts
+yarn.lock
