@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/* ==============================
+   CSS Variables
+================================ */
+
+:root {
+  --primary: #84cc16;
+  --primary-light: #ecfccb;
+
+  --background: #f8fafc;
+  --background-light: #f1f5f9;
+
+  --text: #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary: #94a3b8;
+
+  --border: #e2e8f0;
+}
+
+/* ==============================
+   Tailwind Theme
+================================ */
+
+@theme inline {
+  /* Colors */
+  --color-primary: var(--primary);
+  --color-primary-light: var(--primary-light);
+
+  --color-background: var(--background);
+  --color-background-light: var(--background-light);
+
+  --color-foreground: var(--text);
+  --color-secondary: var(--text-secondary);
+  --color-tertiary: var(--text-tertiary);
+
+  --color-border: var(--border);
+
+  /* Fonts */
+  --font-sans: var(--font-gothic-a1);
+}
+
+/* ==============================
+   Base Styles
+================================ */
+
+@layer base {
+
+  html,
+  body {
+    width: 100%;
+    min-height: 100%;
+  }
+
+  body {
+    font-family: var(--font-gothic-a1), sans-serif;
+    color: var(--text);
+    background-color: var(--background);
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--text-secondary);
+    outline-offset: 2px;
+  }
+}

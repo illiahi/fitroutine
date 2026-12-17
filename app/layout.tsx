@@ -1,26 +1,21 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./styles/globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import { gothicA1 } from "@/app/_assets/fonts/fonts";
+import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Fitroutine",
-  description: "Fitroutine - Your Personal Fitness Companion",
+  title: {
+    default: "FitRoutine",
+    template: "%s | FitRoutine",
+  },
+  description: "운동 루틴 및 운동 기록 관리 서비스",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+const RootLayout = ({ children }: LayoutProps<"/">) => {
   return (
-    <html lang="ko" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col">{children}</body>
+    <html lang="ko" className={gothicA1.variable}>
+      <body>{children}</body>
     </html>
   );
-}
+};
+
+export default RootLayout;
