@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { gothicA1 } from "@/app/_assets/fonts/fonts";
+import { gothicA1 } from "@assets/fonts/fonts";
 import "./globals.css";
 
 export const metadata: Metadata = {
