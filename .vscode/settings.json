@@ -10,5 +10,6 @@
   "prettier.requireConfig": true,
   "files.associations": {
     "*.css": "tailwindcss"
-  }
+  },
+  "emmet.triggerExpansionOnTab": true
 }
