@@ -18,4 +18,12 @@ export const auth = betterAuth({
     // 사용할려는 데이터베이스 종류 지정
     provider: "postgresql",
   }),
+  // 소셜 로그인 제공자 설정
+  socialProviders: {
+    // Google OAuth 로그인 설정
+    google: {
+      clientId: process.env.GOOGLE_CLIENT_ID!,
+      clientSecret: process.env.GOOGLE_CLIENT_SECRET!,
+    },
+  },
 });
