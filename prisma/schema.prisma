@@ -1,13 +1,14 @@
-// This is your Prisma schema file,
-// learn more about it in the docs: https://pris.ly/d/prisma-schema
-
-// Get a free hosted Postgres database in seconds: `npx create-db`
-
+/*
+  generator client: Prisma Client 생성 설정
+  provider: Prisma Client 생성기 지정
+  output: 생성된 코드 저장 경로
+*/
 generator client {
   provider = "prisma-client"
   output   = "../generated/prisma"
 }
 
+/* 사용할 데이터베이스 종류를 지정 */
 datasource db {
   provider = "postgresql"
 }
