@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import AuthGuard from "@components/AuthGuard";
 
 type MainLayoutProps = {
   children: ReactNode;
@@ -6,13 +7,15 @@ type MainLayoutProps = {
 
 const MainLayout = ({ children }: MainLayoutProps) => {
   return (
-    <div className="flex min-h-dvh flex-col">
-      <header className="border-b border-border bg-white p-4">Header</header>
+    <AuthGuard>
+      <div className="flex min-h-dvh flex-col">
+        <header className="border-b border-border bg-white p-4">Header</header>
 
-      <main className="flex-1">{children}</main>
+        <main className="flex-1">{children}</main>
 
-      <nav className="border-t border-border bg-white p-4">Bottom Navigation</nav>
-    </div>
+        <nav className="border-t border-border bg-white p-4">Bottom Navigation</nav>
+      </div>
+    </AuthGuard>
   );
 };
 
