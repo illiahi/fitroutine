@@ -23,7 +23,7 @@ const Dockbar = () => {
           <Link
             key={href}
             href={href}
-            className={`w-1/5 ${isActive ? "text-text" : "text-tertiary"}`}
+            className={`flex-1 ${isActive ? "text-text" : "text-tertiary"}`}
           >
             <span
               aria-hidden="true"
