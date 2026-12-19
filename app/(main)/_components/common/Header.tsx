@@ -18,7 +18,7 @@ const Header = async () => {
       </div>
       <figure className="h-11 w-11 rounded-full border border-border bg-white p-0.5">
         <Image
-          src={session?.user.image ?? "/images/img_default_avatar.png"}
+          src={session?.user.image ?? "/images/profile/img_default_avatar.png"}
           alt="Profile Image"
           width={38}
           height={38}
