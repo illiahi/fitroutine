@@ -1,11 +1,8 @@
 import Image from "next/image";
-import { headers } from "next/headers";
-import { auth } from "@/app/_lib/auth";
+import { requireSession } from "@/app/_lib/session";
 
 const Header = async () => {
-  const session = await auth.api.getSession({
-    headers: await headers(),
-  });
+  const session = await requireSession();
   const today = new Intl.DateTimeFormat("ko-KR", {
     month: "long",
     day: "numeric",
