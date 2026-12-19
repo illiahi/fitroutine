@@ -23,16 +23,12 @@ const Dockbar = () => {
           <Link
             key={href}
             href={href}
-            className={`flex-1 ${isActive ? "text-text" : "text-tertiary"}`}
+            className={`flex-1 ${isActive ? "text-foreground" : "text-tertiary"}`}
           >
             <span
-              aria-hidden="true"
-              className="mx-auto block h-5.5 w-5.5 bg-current"
+              className="mx-auto block size-5.5 bg-current mask-contain mask-center mask-no-repeat"
               style={{
                 maskImage: `url(/images/dockbar/${image})`,
-                maskSize: "contain",
-                maskPosition: "center",
-                maskRepeat: "no-repeat",
               }}
             />
             <p className="mt-1.5 text-center text-[0.6875rem] leading-none font-medium">{title}</p>
