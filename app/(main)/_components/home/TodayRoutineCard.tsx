@@ -9,7 +9,7 @@ const TodayRoutineCard = () => {
         </span>
         <div className="flex items-center gap-1">
           <span className="relative size-3.5">
-            <Image src="/images/icon/ic_home_clock.svg" alt="" fill />
+            <Image src="/images/icon/clock.svg" alt="" fill />
           </span>
           <p className="text-xs leading-none text-tertiary">약 50분 소요</p>
         </div>
@@ -21,7 +21,7 @@ const TodayRoutineCard = () => {
         className="mt-5.5 flex h-13 w-full items-center justify-center gap-2 rounded-button bg-primary"
       >
         <span className="relative size-4.5">
-          <Image src="/images/icon/ic_home_start.svg" alt="" fill />
+          <Image src="/images/icon/start_workout.svg" alt="" fill />
         </span>
         <span className="text-base leading-none font-extrabold">운동 시작</span>
       </button>

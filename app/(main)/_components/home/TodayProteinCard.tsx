@@ -8,13 +8,13 @@ const TodayProteinCard = () => {
         <div className="flex items-center gap-2">
           <span className="flex size-7 items-center justify-center rounded-lg bg-primary-light">
             <span className="relative size-4">
-              <Image src="/images/icon/ic_home_nutrition.svg" alt="" fill />
+              <Image src="/images/icon/nutrition.svg" alt="" fill />
             </span>
           </span>
           <h2 className="text-base leading-none font-extrabold">오늘의 단백질 섭취량</h2>
         </div>
         <button type="button" className="relative size-4.5">
-          <Image src="/images/icon/ic_common_arrow_right_gray.svg" alt="" fill />
+          <Image src="/images/icon/arrow_right_gray.svg" alt="" fill />
         </button>
       </div>
       <div className="flex items-center gap-6 px-1">
