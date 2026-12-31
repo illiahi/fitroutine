@@ -1,4 +1,5 @@
 import { Suspense, type ReactNode } from "react";
+import Loading from "@/app/loading";
 import { redirect } from "next/navigation";
 import { getSession, requireSession } from "@lib/session";
 
@@ -23,7 +24,7 @@ const AuthCheck = async ({ children, guestOnly }: AuthGuardProps) => {
 
 const AuthGuard = ({ children, guestOnly = false }: AuthGuardProps) => {
   return (
-    <Suspense fallback={null}>
+    <Suspense fallback={<Loading />}>
       <AuthCheck guestOnly={guestOnly}>{children}</AuthCheck>
     </Suspense>
   );
