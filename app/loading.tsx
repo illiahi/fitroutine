@@ -4,7 +4,7 @@ const Loading = () => {
   return (
     <div
       role="status"
-      className="fixed inset-0 z-[110] grid place-items-center bg-foreground/25 backdrop-blur-sm"
+      className="fixed inset-0 z-110 grid place-items-center bg-foreground/25 backdrop-blur-sm"
     >
       <div className="flex flex-col items-center gap-4 rounded-card border border-border bg-white px-9 py-6 shadow-xl">
         <div className="relative grid size-16 place-items-center">
