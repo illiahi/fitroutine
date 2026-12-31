@@ -19,7 +19,6 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"],
       "@assets/*": ["./app/_assets/*"],
       "@components/*": ["./app/_components/*"],
       "@constants/*": ["./app/_constants/*"],
@@ -31,7 +30,8 @@
       "@app-types/*": ["./app/_types/*"],
       "@utils/*": ["./app/_utils/*"],
       "@main-components/*": ["./app/(main)/_components/*"],
-      "@auth-components/*": ["./app/(auth)/_components/*"]
+      "@auth-components/*": ["./app/(auth)/_components/*"],
+      "@/*": ["./*"]
     }
   },
   "include": [

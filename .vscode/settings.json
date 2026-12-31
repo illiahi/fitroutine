@@ -11,5 +11,6 @@
   "files.associations": {
     "*.css": "tailwindcss"
   },
-  "emmet.triggerExpansionOnTab": true
+  "emmet.triggerExpansionOnTab": true,
+  "js/ts.preferences.importModuleSpecifier": "non-relative"
 }
