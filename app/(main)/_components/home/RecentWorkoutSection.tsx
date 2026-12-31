@@ -12,7 +12,7 @@ const RecentWorkoutItem = ({ title, date, sets }: RecentWorkoutItemProps) => {
       <div className="flex items-center gap-3">
         <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-background-light">
           <span className="relative size-4.5">
-            <Image src="/images/icon/dumbell.svg" alt="" fill />
+            <Image src="/images/icon/dumbbell.svg" alt="" fill />
           </span>
         </span>
         <div>
