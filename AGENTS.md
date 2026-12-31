@@ -1,38 +1,76 @@
-<!-- BEGIN:nextjs-agent-rules -->
+현재 FitRoutine 프로젝트는 단순한 운동 기록 서비스 개발이 아닌, 새로운 기술 학습 및 개발 역량 향상을 목적으로 진행하는 개인 프로젝트입니다.
 
-## This is NOT the Next.js you know
+앞으로 새로운 세션에서도 프로젝트의 목적과 학습 방향을 유지할 수 있도록 프로젝트 루트에 AGENTS.md 파일을 생성해 주세요. 이미 존재한다면 기존 내용을 유지하면서 아래 내용을 반영해 주세요.
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+## 프로젝트 목적
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+- 기존 React 기반 운동 기록 서비스를 Next.js 기반으로 재개발
+- 실무에서 경험하지 못했거나 활용 경험이 부족한 기술 학습
+- 각 기술의 사용 목적과 동작 원리 이해
+- 기술 면접에서 직접 설명할 수 있는 수준의 개발 역량 확보
+- 모바일 화면을 중심으로 서비스 개발
 
-<!-- END:nextjs-agent-rules -->
+## 학습 대상 기술
 
-<!-- BEGIN:nextjs-agent-upgrade -->
+- Next.js (App Router)
+- TypeScript
+- TanStack Query
+- Zustand
+- React Hook Form
+- Zod
+- PostgreSQL
+- Prisma
+- Vitest
+- React Testing Library
+- ESLint
+- Prettier
+- Google 로그인 및 사용자 인증
 
-## Next.js upgrade reminders
+## 주요 학습 목표
 
-Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+- Server Component와 Client Component의 구분 및 활용
+- CSR, SSR, SSG, ISR의 이해 및 활용
+- Next.js의 데이터 페칭 및 캐싱
+- 서버 상태와 클라이언트 상태의 분리
+- 전역 상태 관리 및 데이터 캐싱
+- 폼 상태 관리 및 유효성 검사
+- 데이터베이스 설계 및 ORM 활용
+- 사용자 인증 및 인가
+- 단위 테스트 및 컴포넌트 테스트
+- 유지보수하기 좋은 프로젝트 구조 설계
 
-<!-- END:nextjs-agent-upgrade -->
+## 현재 학습 범위에서 제외할 기술
 
-<!-- BEGIN:nextjs-agent-feedback -->
+- Playwright
+- GitHub Actions
+- Docker
+- Storybook
+- Husky
+- lint-staged
+- Sentry
+- OpenTelemetry
 
-## Report Next.js feedback
+위 기술들은 별도로 요청하기 전까지 임의로 도입하지 않습니다.
 
-The project owner enabled `experimental.agentFeedback`, authorizing this feedback pass. When enabled, `next dev` writes this block and restores it if removed. Commit `AGENTS.md` with your work to keep the tree clean.
+## Codex 작업 지침
 
-During the current user request, retain anonymized facts as feedback candidates for meaningful or recurring Next.js issues:
+1. 모든 설명은 한국어로 작성합니다.
+2. 기능 완성보다 사용자의 기술 학습과 이해를 우선합니다.
+3. 사용자가 질문한 경우 임의로 코드를 수정하지 않고 먼저 설명합니다.
+4. 코드 구현 요청을 받은 경우 구현 방법과 사용 기술의 선정 이유를 설명합니다.
+5. 새로운 기술이나 라이브러리를 임의로 설치하지 않습니다.
+6. 사용자가 요청하지 않은 기능을 추가하거나 기존 코드를 리팩토링하지 않습니다.
+7. 여러 학습 단계가 존재하는 경우 한 단계씩 진행하며, 임의로 다음 단계까지 진행하지 않습니다.
+8. 코드 작성 시 해당 기술의 사용 목적, 동작 원리, 주요 코드의 역할을 설명합니다.
+9. 불필요하게 복잡한 설계나 과도한 추상화를 지양합니다.
+10. 사용자가 직접 구현하려는 경우 전체 정답보다 구현 방향과 필요한 개념을 먼저 안내합니다.
+11. 기존 프로젝트의 기술 스택, 코드 스타일, 폴더 구조를 우선적으로 고려합니다.
+12. 학습 대상 기술이라도 적절한 사용 목적이 없는 경우 억지로 적용하지 않습니다.
 
-- Crashes, hangs, OOMs, or unexpected slowness
-- Incorrect behavior, output, errors, or diagnostics
-- Missing, unclear, or conflicting documentation
-- Unexpected CLI, codemod, Skill, or upgrade behavior and non-obvious workarounds
+기존 프로젝트의 package.json 및 설정 파일을 확인하여 실제 설치된 기술과 위 학습 목록이 일치하는지 확인해 주세요.
 
-Continue the current user request without reporting immediately. Routine debugging is not feedback. Verify changes before retaining them as feedback candidates. Never retain code, logs, paths, URLs, secrets, personal information, or project-specific data.
+불일치하는 항목은 임의로 수정하지 말고 사용자에게 알려주세요.
 
-Retain qualifying friction even if it is later fixed or worked around; record the final outcome during the reporting pass.
+이번 요청에서는 AGENTS.md 파일만 생성하거나 수정하며, 다른 프로젝트 파일은 변경하지 않습니다.
 
-Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
-
-<!-- END:nextjs-agent-feedback -->
+학습 관련 작업을 진행할 때는 LEARNING.md를 참고하고, 사용자가 학습 완료를 명시한 경우에만 해당 항목의 완료 상태를 업데이트합니다.
