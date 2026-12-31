@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import AuthGuard from "@components/AuthGuard";
-import Header from "./_components/common/Header";
-import Dockbar from "./_components/common/Dockbar";
+import Header from "@main-components/common/Header";
+import Dockbar from "@main-components/common/Dockbar";
 
 type MainLayoutProps = {
   children: ReactNode;
