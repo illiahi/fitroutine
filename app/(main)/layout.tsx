@@ -12,9 +12,7 @@ const MainLayout = ({ children }: MainLayoutProps) => {
     <AuthGuard>
       <div className="flex min-h-dvh flex-col">
         <Header />
-
-        <main className="flex-1">{children}</main>
-
+        <main className="flex-1 px-5">{children}</main>
         <Dockbar />
       </div>
     </AuthGuard>
