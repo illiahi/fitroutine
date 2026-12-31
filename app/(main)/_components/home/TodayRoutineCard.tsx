@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const TodayRoutineCard = () => {
   return (
-    <div className="w-full rounded-[20px] bg-foreground p-6">
+    <div className="w-full rounded-card bg-foreground p-6">
       <div className="mb-5 flex items-center justify-between">
         <span className="flex h-5.5 w-14.25 items-center justify-center rounded-md bg-slate-700 text-[0.6875rem] leading-none font-bold text-primary">
           TODAY
@@ -18,7 +18,7 @@ const TodayRoutineCard = () => {
       <p className="mt-2.75 text-sm leading-none text-tertiary">운동 5개 · 총 20세트 진행 예정</p>
       <button
         type="button"
-        className="mt-5.5 flex h-13 w-full items-center justify-center gap-2 rounded-[14px] bg-primary"
+        className="mt-5.5 flex h-13 w-full items-center justify-center gap-2 rounded-button bg-primary"
       >
         <span className="relative size-4.5">
           <Image src="/images/icon/ic_home_start.svg" alt="" fill />

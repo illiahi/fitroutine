@@ -38,6 +38,9 @@
 
   /* Fonts */
   --font-sans: var(--font-gothic-a1);
+
+  --radius-card: 20px;
+  --radius-button: 14px;
 }
 
 /* ==============================
@@ -45,7 +48,6 @@
 ================================ */
 
 @layer base {
-
   html,
   body {
     width: 100%;
