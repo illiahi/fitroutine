@@ -29,7 +29,9 @@
       "@schemas/*": ["./app/_schemas/*"],
       "@stores/*": ["./app/_stores/*"],
       "@app-types/*": ["./app/_types/*"],
-      "@utils/*": ["./app/_utils/*"]
+      "@utils/*": ["./app/_utils/*"],
+      "@main-components/*": ["./app/(main)/_components/*"],
+      "@auth-components/*": ["./app/(auth)/_components/*"]
     }
   },
   "include": [
