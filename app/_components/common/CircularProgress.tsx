@@ -9,7 +9,7 @@ const CircularProgress = ({ percentage }: CircularProgressProps) => {
   const offset = circumference * (1 - progress / 100);
 
   return (
-    <div className="relative size-18 shrink-9">
+    <div className="relative size-18 shrink-0">
       <svg viewBox="0 0 72 72" className="size-full -rotate-90">
         <circle cx="36" cy="36" r={radius} strokeWidth={8} className="fill-none stroke-slate-200" />
         <circle
