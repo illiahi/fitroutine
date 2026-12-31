@@ -4,7 +4,7 @@ import CircularProgress from "@components/common/CircularProgress";
 const TodayProteinCard = () => {
   return (
     <div className="w-full rounded-card border border-border bg-white p-5">
-      <div className="mb-5 flex items-center justify-between">
+      <button type="button" className="mb-5 flex w-full items-center justify-between">
         <div className="flex items-center gap-2">
           <span className="flex size-7 items-center justify-center rounded-lg bg-primary-light">
             <span className="relative size-4">
@@ -13,10 +13,10 @@ const TodayProteinCard = () => {
           </span>
           <h2 className="text-base leading-none font-extrabold">오늘의 단백질 섭취량</h2>
         </div>
-        <button type="button" className="relative size-4.5">
+        <span className="relative size-4.5">
           <Image src="/images/icon/arrow_right_gray.svg" alt="" fill />
-        </button>
-      </div>
+        </span>
+      </button>
       <div className="flex items-center gap-6 px-1">
         <CircularProgress percentage={66} />
         <div>
