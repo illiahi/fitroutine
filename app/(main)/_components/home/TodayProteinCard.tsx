@@ -4,7 +4,7 @@ import CircularProgress from "@components/common/CircularProgress";
 
 const TodayProteinCard = () => {
   return (
-    <div className="w-full rounded-card border border-border bg-white p-5">
+    <section className="w-full rounded-card border border-border bg-white p-5">
       <h2 className="mb-5">
         <Link href="/nutrition" className="flex w-full items-center justify-between">
           <span className="flex items-center gap-2">
@@ -32,7 +32,7 @@ const TodayProteinCard = () => {
           </p>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const TodayRoutineCard = () => {
   return (
-    <div className="w-full rounded-card bg-foreground p-6">
+    <section className="w-full rounded-card bg-foreground p-6">
       <div className="mb-5 flex items-center justify-between">
         <span className="flex h-5.5 w-14.25 items-center justify-center rounded-md bg-slate-700 text-[0.6875rem] leading-none font-bold text-primary">
           TODAY
@@ -25,7 +25,7 @@ const TodayRoutineCard = () => {
         </span>
         <span className="text-base leading-none font-extrabold">운동 시작</span>
       </button>
-    </div>
+    </section>
   );
 };
 
