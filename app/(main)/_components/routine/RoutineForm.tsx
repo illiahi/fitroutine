@@ -107,6 +107,20 @@ const RoutineForm = () => {
           />
         </div>
         <RoutineExerciseList fields={fields} onRemove={remove} onMove={move} />
+        <button
+          type="button"
+          className="mt-3 flex h-12 w-full items-center justify-center rounded-button border border-border bg-white"
+        >
+          <span className="inline-block size-5 bg-[#475569] mask-[url('/images/icon/plus.svg')] mask-contain mask-center mask-no-repeat" />
+          <span className="ml-1.5 text-[0.875rem] leading-none font-bold text-secondary">
+            운동 추가
+          </span>
+        </button>
+        <div className="fixed right-0 bottom-0 left-0 border-t border-border bg-white px-5 py-4">
+          <PrimaryButton type="submit" className="w-full">
+            루틴 저장
+          </PrimaryButton>
+        </div>
       </form>
       {errors.name && <p className="mt-2 text-sm text-red-500">{errors.name.message}</p>}
     </>
