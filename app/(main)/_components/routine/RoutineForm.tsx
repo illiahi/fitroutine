@@ -4,12 +4,12 @@ import { useForm, useFieldArray, FormProvider } from "react-hook-form";
 import RoutineExerciseList from "./RoutineExerciseList";
 import PrimaryButton from "@components/common/PrimaryButton";
 
-interface RoutineExerciseSet {
+export interface RoutineExerciseSet {
   weight: number;
   reps: number;
 }
 
-interface RoutineExercise {
+export interface RoutineExercise {
   name: string;
   sets: RoutineExerciseSet[];
 }

@@ -2,11 +2,15 @@
 
 import { Fragment, useState } from "react";
 import { useFormContext, useWatch } from "react-hook-form";
+import { DragDropProvider, PointerSensor, KeyboardSensor } from "@dnd-kit/react";
+import { useSortable, isSortable } from "@dnd-kit/react/sortable";
+import { PointerActivationConstraints } from "@dnd-kit/dom";
 import Image from "next/image";
 import { formatRange } from "@utils/formatRange";
 
 import type { FieldArrayWithId } from "react-hook-form";
-import type { RoutineFormValues } from "./RoutineForm";
+import type { DragEndEvent } from "@dnd-kit/react";
+import type { RoutineFormValues, RoutineExerciseSet } from "./RoutineForm";
 
 interface RoutineExerciseListProps {
   fields: FieldArrayWithId<RoutineFormValues, "exercises">[];
@@ -20,21 +24,46 @@ interface RoutineExerciseItemProps {
   onRemove: () => void;
 }
 
+const sensors = [
+  PointerSensor.configure({
+    activationConstraints: (event) => {
+      if (event.pointerType === "touch") {
+        return [
+          new PointerActivationConstraints.Delay({
+            value: 100,
+            tolerance: 8,
+          }),
+        ];
+      }
+
+      return undefined;
+    },
+  }),
+  KeyboardSensor,
+];
+
 const RoutineExerciseItem = ({ exercise, index, onRemove }: RoutineExerciseItemProps) => {
   const [isOpen, setIsOpen] = useState(false);
 
   const { name } = exercise;
 
   const { register } = useFormContext<RoutineFormValues>();
-  const sets = useWatch({
+  const sets: RoutineExerciseSet[] = useWatch({
     name: `exercises.${index}.sets`,
+  });
+  const { ref, handleRef, isDragging } = useSortable({
+    id: exercise.id,
+    index,
   });
 
   const weightRange = formatRange(sets.map((set) => set.weight).filter(Number.isFinite));
   const repsRange = formatRange(sets.map((set) => set.reps).filter(Number.isFinite));
 
   return (
-    <div className="w-full rounded-card border border-border bg-white px-5 py-3 shadow-[0_4px_12px_rgba(15,23,42,0.06)]">
+    <div
+      className={`w-full rounded-card border border-border bg-white px-5 py-3 shadow-[0_4px_12px_rgba(15,23,42,0.06)] ${isDragging ? "shadow-[0_8px_24px_rgba(15,23,42,0.16)]" : "shadow-[0_4px_12px_rgba(15,23,42,0.06)]"}`}
+      ref={ref}
+    >
       <div className="flex items-center justify-between">
         <div className="flex min-w-0 items-center">
           <span className="mr-3 flex size-7 shrink-0 items-center justify-center rounded-lg bg-background-light text-[0.8125rem] leading-none font-extrabold text-secondary">
@@ -48,8 +77,19 @@ const RoutineExerciseItem = ({ exercise, index, onRemove }: RoutineExerciseItemP
           </div>
         </div>
         <div className="flex shrink-0 items-center gap-1">
-          <button type="button" className="flex size-8 items-center justify-center">
-            <Image src="/images/icon/routine_move.svg" alt="" width={16} height={16} />
+          <button
+            type="button"
+            ref={handleRef}
+            className="flex size-8 cursor-grab touch-none items-center justify-center active:cursor-grabbing"
+          >
+            <Image
+              src="/images/icon/routine_move.svg"
+              alt=""
+              width={16}
+              height={16}
+              draggable={false}
+              className="pointer-events-none"
+            />
           </button>
           <button
             type="button"
@@ -78,7 +118,7 @@ const RoutineExerciseItem = ({ exercise, index, onRemove }: RoutineExerciseItemP
           <p className="text-[0.75rem] leading-none font-medium text-[#64748B]">세트</p>
           <p className="text-[0.75rem] leading-none font-medium text-[#64748B]">무게</p>
           <p className="text-[0.75rem] leading-none font-medium text-[#64748B]">횟수</p>
-          {sets.map((set, setIndex) => (
+          {sets.map((_, setIndex) => (
             <Fragment key={setIndex}>
               <p className="text-[0.8125rem] leading-none font-bold text-secondary">
                 {setIndex + 1}세트
@@ -116,8 +156,25 @@ const RoutineExerciseItem = ({ exercise, index, onRemove }: RoutineExerciseItemP
 };
 
 const RoutineExerciseList = ({ fields, onRemove, onMove }: RoutineExerciseListProps) => {
+  const handleDragEnd = (event: DragEndEvent) => {
+    const {
+      canceled,
+      operation: { source },
+    } = event;
+
+    if (canceled) return;
+    if (isSortable(source)) {
+      const from = source.initialIndex;
+      const to = source.index;
+
+      if (from !== to) {
+        onMove(from, to);
+      }
+    }
+  };
+
   return (
-    <div>
+    <DragDropProvider sensors={sensors} onDragEnd={handleDragEnd}>
       <div className="mb-3 flex items-center justify-between">
         <p className="text-[1.125rem] leading-none font-extrabold">운동 목록</p>
         <span className="flex h-7 w-18.5 items-center justify-center rounded-[30px] bg-primary-light text-[0.8125rem] leading-none font-bold">
@@ -134,7 +191,7 @@ const RoutineExerciseList = ({ fields, onRemove, onMove }: RoutineExerciseListPr
           />
         ))}
       </div>
-    </div>
+    </DragDropProvider>
   );
 };
 
