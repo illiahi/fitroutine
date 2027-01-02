@@ -1,3 +1,7 @@
+"use client";
+
+import { Fragment, useState } from "react";
+import { useFormContext, useWatch } from "react-hook-form";
 import Image from "next/image";
 import { formatRange } from "@utils/formatRange";
 
@@ -17,44 +21,96 @@ interface RoutineExerciseItemProps {
 }
 
 const RoutineExerciseItem = ({ exercise, index, onRemove }: RoutineExerciseItemProps) => {
-  const { name, sets } = exercise;
-  const weightRange = formatRange(sets.map((set) => set.weight));
-  const repsRange = formatRange(sets.map((set) => set.reps));
+  const [isOpen, setIsOpen] = useState(false);
+
+  const { name } = exercise;
+
+  const { register } = useFormContext<RoutineFormValues>();
+  const sets = useWatch({
+    name: `exercises.${index}.sets`,
+  });
+
+  const weightRange = formatRange(sets.map((set) => set.weight).filter(Number.isFinite));
+  const repsRange = formatRange(sets.map((set) => set.reps).filter(Number.isFinite));
 
   return (
-    <div className="flex w-full items-center justify-between rounded-card border border-border bg-white px-5 py-3 shadow-[0_4px_12px_rgba(15,23,42,0.06)]">
-      <div className="flex items-center">
-        <span className="mr-3 flex size-7 items-center justify-center rounded-lg bg-background-light text-[0.8125rem] leading-none font-extrabold text-secondary">
-          {String(index + 1).padStart(2, "0")}
-        </span>
-        <div>
-          <p className="mb-2.5 text-[1.125rem] leading-none font-extrabold">{name}</p>
-          <p className="text-[0.875rem] leading-none font-medium text-secondary">
-            {sets.length}세트 · {weightRange}kg · {repsRange}회
-          </p>
+    <div className="w-full rounded-card border border-border bg-white px-5 py-3 shadow-[0_4px_12px_rgba(15,23,42,0.06)]">
+      <div className="flex items-center justify-between">
+        <div className="flex min-w-0 items-center">
+          <span className="mr-3 flex size-7 shrink-0 items-center justify-center rounded-lg bg-background-light text-[0.8125rem] leading-none font-extrabold text-secondary">
+            {String(index + 1).padStart(2, "0")}
+          </span>
+          <div className="min-w-0">
+            <p className="mb-1.25 truncate text-[1.125rem] leading-5.5 font-extrabold">{name}</p>
+            <p className="text-[0.875rem]/[1.125rem] font-medium text-secondary">
+              {sets.length}세트 · {weightRange}kg · {repsRange}회
+            </p>
+          </div>
+        </div>
+        <div className="flex shrink-0 items-center gap-1">
+          <button type="button" className="flex size-8 items-center justify-center">
+            <Image src="/images/icon/routine_move.svg" alt="" width={16} height={16} />
+          </button>
+          <button
+            type="button"
+            className="flex size-8 items-center justify-center"
+            onClick={onRemove}
+          >
+            <Image src="/images/icon/routine_remove.svg" alt="" width={18} height={18} />
+          </button>
+          <button
+            type="button"
+            className="flex size-8 items-center justify-center"
+            onClick={() => setIsOpen(!isOpen)}
+          >
+            <Image
+              src="/images/icon/arrow_right_gray.svg"
+              alt=""
+              width={18}
+              height={18}
+              className={`transition-transform ${isOpen ? "-rotate-90" : "rotate-90"}`}
+            />
+          </button>
         </div>
       </div>
-      <div className="flex items-center gap-1">
-        <button type="button" className="flex size-8 items-center justify-center">
-          <Image src="/images/icon/routine_move.svg" alt="" width={16} height={16} />
-        </button>
-        <button
-          type="button"
-          className="flex size-8 items-center justify-center"
-          onClick={onRemove}
-        >
-          <Image src="/images/icon/routine_remove.svg" alt="" width={18} height={18} />
-        </button>
-        <button type="button" className="flex size-8 items-center justify-center">
-          <Image
-            src="/images/icon/arrow_right_gray.svg"
-            alt=""
-            width={18}
-            height={18}
-            className="rotate-90"
-          />
-        </button>
-      </div>
+      {isOpen && (
+        <div className="mt-3 grid grid-cols-[46px_minmax(0,1fr)_minmax(0,1fr)] items-center gap-x-3 gap-y-2 border-t border-border pt-3">
+          <p className="text-[0.75rem] leading-none font-medium text-[#64748B]">세트</p>
+          <p className="text-[0.75rem] leading-none font-medium text-[#64748B]">무게</p>
+          <p className="text-[0.75rem] leading-none font-medium text-[#64748B]">횟수</p>
+          {sets.map((set, setIndex) => (
+            <Fragment key={setIndex}>
+              <p className="text-[0.8125rem] leading-none font-bold text-secondary">
+                {setIndex + 1}세트
+              </p>
+              <div className="relative">
+                <input
+                  type="text"
+                  className="h-11 w-full min-w-0 rounded-[10px] border border-border bg-background px-3 text-[0.875rem] leading-none font-medium"
+                  {...register(`exercises.${index}.sets.${setIndex}.weight`, {
+                    valueAsNumber: true,
+                  })}
+                />
+                <p className="absolute top-1/2 right-3 -translate-y-1/2 transform text-[0.75rem] leading-none font-medium text-[#64748B]">
+                  kg
+                </p>
+              </div>
+              <div className="relative">
+                <input
+                  type="text"
+                  className="h-11 w-full min-w-0 rounded-[10px] border border-border bg-background px-3 text-[0.875rem] leading-none font-medium"
+                  {...register(`exercises.${index}.sets.${setIndex}.reps`, {
+                    valueAsNumber: true,
+                  })}
+                />
+                <p className="absolute top-1/2 right-3 -translate-y-1/2 transform text-[0.75rem] leading-none font-medium text-[#64748B]">
+                  회
+                </p>
+              </div>
+            </Fragment>
+          ))}
+        </div>
+      )}
     </div>
   );
 };

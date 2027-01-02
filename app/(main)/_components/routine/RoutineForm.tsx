@@ -1,6 +1,6 @@
 "use client";
 
-import { useForm, useFieldArray } from "react-hook-form";
+import { useForm, useFieldArray, FormProvider } from "react-hook-form";
 import RoutineExerciseList from "./RoutineExerciseList";
 import PrimaryButton from "@components/common/PrimaryButton";
 
@@ -63,17 +63,18 @@ const tmpData: RoutineExercise[] = [
 ];
 
 const RoutineForm = () => {
-  const {
-    register,
-    control,
-    handleSubmit,
-    formState: { errors },
-  } = useForm<RoutineFormValues>({
+  const methods = useForm<RoutineFormValues>({
     defaultValues: {
       name: "",
       exercises: tmpData,
     },
   });
+  const {
+    register,
+    control,
+    handleSubmit,
+    formState: { errors },
+  } = methods;
   const { fields, append, remove, move } = useFieldArray({
     control,
     name: "exercises",
@@ -84,7 +85,7 @@ const RoutineForm = () => {
   };
 
   return (
-    <>
+    <FormProvider {...methods}>
       <form onSubmit={handleSubmit(onSubmit)}>
         <div className="mb-5 w-full rounded-2xl border border-border bg-white px-4.5 py-4">
           <label
@@ -123,7 +124,7 @@ const RoutineForm = () => {
         </div>
       </form>
       {errors.name && <p className="mt-2 text-sm text-red-500">{errors.name.message}</p>}
-    </>
+    </FormProvider>
   );
 };
 
