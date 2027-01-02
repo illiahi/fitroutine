@@ -61,7 +61,7 @@ const RoutineExerciseItem = ({ exercise, index, onRemove }: RoutineExerciseItemP
 
   return (
     <div
-      className={`w-full rounded-card border border-border bg-white px-5 py-3 shadow-[0_4px_12px_rgba(15,23,42,0.06)] ${isDragging ? "shadow-[0_8px_24px_rgba(15,23,42,0.16)]" : "shadow-[0_4px_12px_rgba(15,23,42,0.06)]"}`}
+      className={`w-full rounded-card border border-border bg-white px-5 py-3 ${isDragging ? "shadow-[0_8px_24px_rgba(15,23,42,0.16)]" : "shadow-[0_4px_12px_rgba(15,23,42,0.06)]"}`}
       ref={ref}
     >
       <div className="flex items-center justify-between">
